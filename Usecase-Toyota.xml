@@ -1,0 +1,1302 @@
+<?xml version="1.0" encoding="windows-1252"?>
+<xmi:XMI xmi:version="2.1" xmlns:uml="http://schema.omg.org/spec/UML/2.1" xmlns:xmi="http://schema.omg.org/spec/XMI/2.1" xmlns:thecustomprofile="http://www.sparxsystems.com/profiles/thecustomprofile/1.0">
+	<xmi:Documentation exporter="Enterprise Architect" exporterVersion="6.5"/>
+	<uml:Model xmi:type="uml:Model" name="EA_Model" visibility="public">
+		<packagedElement xmi:type="uml:Package" xmi:id="EAPK_3864ABB6_FE65_4aba_BD29_3280B2C856E6" name="Package1" visibility="public">
+			<packagedElement xmi:type="uml:Actor" xmi:id="EAID_2442E5D1_7BA1_4303_A6F5_031642673678" name="Admin" visibility="public">
+				<generalization xmi:type="uml:Generalization" xmi:id="EAID_99CF9893_EA6F_453e_846A_36B43FC01F52" general="EAID_DF1C0B20_0A4A_4f3a_97BC_2EEC84D774AA"/>
+			</packagedElement>
+			<packagedElement xmi:type="uml:Association" xmi:id="EAID_B094ACF8_A710_4ccd_B1A4_9030674AFE3B" visibility="public">
+				<memberEnd xmi:idref="EAID_dst94ACF8_A710_4ccd_B1A4_9030674AFE3B"/>
+				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_dst94ACF8_A710_4ccd_B1A4_9030674AFE3B" visibility="public" association="EAID_B094ACF8_A710_4ccd_B1A4_9030674AFE3B" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+					<type xmi:idref="EAID_C6D1089F_F3B4_4a5c_B2F1_3945EAA59AED"/>
+				</ownedEnd>
+				<memberEnd xmi:idref="EAID_src94ACF8_A710_4ccd_B1A4_9030674AFE3B"/>
+				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_src94ACF8_A710_4ccd_B1A4_9030674AFE3B" visibility="public" association="EAID_B094ACF8_A710_4ccd_B1A4_9030674AFE3B" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+					<type xmi:idref="EAID_2442E5D1_7BA1_4303_A6F5_031642673678"/>
+				</ownedEnd>
+			</packagedElement>
+			<packagedElement xmi:type="uml:Actor" xmi:id="EAID_DF1C0B20_0A4A_4f3a_97BC_2EEC84D774AA" name="Receptionniste" visibility="public"/>
+			<packagedElement xmi:type="uml:Association" xmi:id="EAID_356AFE15_C90F_4f02_A60B_8EA6FA923588" visibility="public">
+				<memberEnd xmi:idref="EAID_dst6AFE15_C90F_4f02_A60B_8EA6FA923588"/>
+				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_dst6AFE15_C90F_4f02_A60B_8EA6FA923588" visibility="public" association="EAID_356AFE15_C90F_4f02_A60B_8EA6FA923588" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+					<type xmi:idref="EAID_2949B596_C835_4be5_AF4B_AB091FA68F5F"/>
+				</ownedEnd>
+				<memberEnd xmi:idref="EAID_src6AFE15_C90F_4f02_A60B_8EA6FA923588"/>
+				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_src6AFE15_C90F_4f02_A60B_8EA6FA923588" visibility="public" association="EAID_356AFE15_C90F_4f02_A60B_8EA6FA923588" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+					<type xmi:idref="EAID_DF1C0B20_0A4A_4f3a_97BC_2EEC84D774AA"/>
+				</ownedEnd>
+			</packagedElement>
+			<packagedElement xmi:type="uml:Association" xmi:id="EAID_3AEBA2C3_B2CB_422c_B4EC_0CE21CA43F5A" visibility="public">
+				<memberEnd xmi:idref="EAID_dstEBA2C3_B2CB_422c_B4EC_0CE21CA43F5A"/>
+				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_dstEBA2C3_B2CB_422c_B4EC_0CE21CA43F5A" visibility="public" association="EAID_3AEBA2C3_B2CB_422c_B4EC_0CE21CA43F5A" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+					<type xmi:idref="EAID_91D3E6A8_2E20_486d_ACC0_1075F9C192A8"/>
+				</ownedEnd>
+				<memberEnd xmi:idref="EAID_srcEBA2C3_B2CB_422c_B4EC_0CE21CA43F5A"/>
+				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_srcEBA2C3_B2CB_422c_B4EC_0CE21CA43F5A" visibility="public" association="EAID_3AEBA2C3_B2CB_422c_B4EC_0CE21CA43F5A" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+					<type xmi:idref="EAID_DF1C0B20_0A4A_4f3a_97BC_2EEC84D774AA"/>
+				</ownedEnd>
+			</packagedElement>
+			<packagedElement xmi:type="uml:Association" xmi:id="EAID_5D1403C8_0FFE_4a2b_99A4_5F0BE30D0A79" visibility="public">
+				<memberEnd xmi:idref="EAID_dst1403C8_0FFE_4a2b_99A4_5F0BE30D0A79"/>
+				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_dst1403C8_0FFE_4a2b_99A4_5F0BE30D0A79" visibility="public" association="EAID_5D1403C8_0FFE_4a2b_99A4_5F0BE30D0A79" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+					<type xmi:idref="EAID_4F32176B_B639_4a07_ABE9_E29CF4C251B4"/>
+				</ownedEnd>
+				<memberEnd xmi:idref="EAID_src1403C8_0FFE_4a2b_99A4_5F0BE30D0A79"/>
+				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_src1403C8_0FFE_4a2b_99A4_5F0BE30D0A79" visibility="public" association="EAID_5D1403C8_0FFE_4a2b_99A4_5F0BE30D0A79" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+					<type xmi:idref="EAID_DF1C0B20_0A4A_4f3a_97BC_2EEC84D774AA"/>
+				</ownedEnd>
+			</packagedElement>
+			<packagedElement xmi:type="uml:Association" xmi:id="EAID_99D13B0B_D9ED_4a0f_A754_C783E95935F3" visibility="public">
+				<memberEnd xmi:idref="EAID_dstD13B0B_D9ED_4a0f_A754_C783E95935F3"/>
+				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_dstD13B0B_D9ED_4a0f_A754_C783E95935F3" visibility="public" association="EAID_99D13B0B_D9ED_4a0f_A754_C783E95935F3" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+					<type xmi:idref="EAID_90911C97_6D75_4dae_80B6_E4DA9065C5B6"/>
+				</ownedEnd>
+				<memberEnd xmi:idref="EAID_srcD13B0B_D9ED_4a0f_A754_C783E95935F3"/>
+				<ownedEnd xmi:type="uml:Property" xmi:id="EAID_srcD13B0B_D9ED_4a0f_A754_C783E95935F3" visibility="public" association="EAID_99D13B0B_D9ED_4a0f_A754_C783E95935F3" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false" aggregation="none">
+					<type xmi:idref="EAID_DF1C0B20_0A4A_4f3a_97BC_2EEC84D774AA"/>
+				</ownedEnd>
+			</packagedElement>
+			<packagedElement xmi:type="uml:UseCase" xmi:id="EAID_56239529_9A42_4c9b_9AFB_D99A4669B4C5" name="Ajouter client" visibility="public"/>
+			<packagedElement xmi:type="uml:UseCase" xmi:id="EAID_69DEECFB_C5CA_4bc0_A36B_AF9421364ACF" name="Ajouter intervention" visibility="public"/>
+			<packagedElement xmi:type="uml:UseCase" xmi:id="EAID_7DC7618B_5B75_483e_87CE_3F486BECFC50" name="Ajouter utilisateur" visibility="public"/>
+			<packagedElement xmi:type="uml:UseCase" xmi:id="EAID_EBB82CC8_70EC_4e92_912F_F1307002132A" name="Ajouter véhicule" visibility="public"/>
+			<packagedElement xmi:type="uml:UseCase" xmi:id="EAID_7C42DC3C_3B8B_4268_BF96_D3F9923A6AE3" name="Associer véhicule à client" visibility="public"/>
+			<packagedElement xmi:type="uml:UseCase" xmi:id="EAID_90911C97_6D75_4dae_80B6_E4DA9065C5B6" name="Consulter tableau de bord" visibility="public"/>
+			<packagedElement xmi:type="uml:UseCase" xmi:id="EAID_33E5EBD0_215B_4c9d_8FE8_BFE1E1406D2E" name="Filtrer interventions" visibility="public">
+				<extend xmi:type="uml:Extend" xmi:id="EAID_AD30B4F4_1E23_492f_B326_BB75C54D1EDB" visibility="public" extendedCase="EAID_508763DD_56D9_4521_BF89_F505F85592F5"/>
+			</packagedElement>
+			<packagedElement xmi:type="uml:UseCase" xmi:id="EAID_729D2F70_AEFB_4d04_958C_CC568032E175" name="Générer bon d’intervention" visibility="public">
+				<extend xmi:type="uml:Extend" xmi:id="EAID_0B5EB9C0_3990_4754_AC8E_207F2D6A49A2" visibility="public" extendedCase="EAID_508763DD_56D9_4521_BF89_F505F85592F5"/>
+			</packagedElement>
+			<packagedElement xmi:type="uml:UseCase" xmi:id="EAID_2949B596_C835_4be5_AF4B_AB091FA68F5F" name="Gérer clients" visibility="public">
+				<include xmi:type="uml:Include" xmi:id="EAID_220A5436_12BA_490a_A416_9D03AB9B34D5" visibility="public" addition="EAID_B0D1498B_0788_42c4_838A_04DEF097A5AB"/>
+				<include xmi:type="uml:Include" xmi:id="EAID_2CF0A1D9_7CBA_476c_95A6_37FAD57FBAA5" visibility="public" addition="EAID_56239529_9A42_4c9b_9AFB_D99A4669B4C5"/>
+				<include xmi:type="uml:Include" xmi:id="EAID_68391BD3_1E97_43d4_B041_AFE7AFB23E45" visibility="public" addition="EAID_460A157E_3D1D_40da_81C2_C3534291975D"/>
+				<include xmi:type="uml:Include" xmi:id="EAID_C8A156F3_B5DE_4e25_A34A_AD96AF042069" visibility="public" addition="EAID_6979095E_7FE8_4b38_8367_B81E0EEEFC0F"/>
+				<include xmi:type="uml:Include" xmi:id="EAID_FEB5EE90_B251_41d1_A3A5_6FB0E36B9AEB" visibility="public" addition="EAID_C5941402_854A_4e32_A8AD_856FF76A84B1"/>
+			</packagedElement>
+			<packagedElement xmi:type="uml:UseCase" xmi:id="EAID_91D3E6A8_2E20_486d_ACC0_1075F9C192A8" name="Gérer interventions" visibility="public">
+				<include xmi:type="uml:Include" xmi:id="EAID_11D0F376_CA50_49ef_B942_A3A2BE03DBB3" visibility="public" addition="EAID_508763DD_56D9_4521_BF89_F505F85592F5"/>
+				<include xmi:type="uml:Include" xmi:id="EAID_8175F5A7_9E2E_431e_AA06_C3E5C4C6415C" visibility="public" addition="EAID_69DEECFB_C5CA_4bc0_A36B_AF9421364ACF"/>
+			</packagedElement>
+			<packagedElement xmi:type="uml:UseCase" xmi:id="EAID_C6D1089F_F3B4_4a5c_B2F1_3945EAA59AED" name="Gérer utilisateur" visibility="public">
+				<include xmi:type="uml:Include" xmi:id="EAID_5F73D777_F132_46f9_A288_6F71AFE36CFA" visibility="public" addition="EAID_A7394A6C_EFC0_4ea2_B45F_FDCC28ABE594"/>
+				<include xmi:type="uml:Include" xmi:id="EAID_7B9525EC_0239_4875_8CFA_ACB83DB22F25" visibility="public" addition="EAID_A97DBE9C_41F6_46f3_846F_594A0D95659E"/>
+				<include xmi:type="uml:Include" xmi:id="EAID_AAAEDD0A_CBAF_44a3_9F40_A5B840C3C780" visibility="public" addition="EAID_7DC7618B_5B75_483e_87CE_3F486BECFC50"/>
+			</packagedElement>
+			<packagedElement xmi:type="uml:UseCase" xmi:id="EAID_4F32176B_B639_4a07_ABE9_E29CF4C251B4" name="Gérer véhicule" visibility="public">
+				<include xmi:type="uml:Include" xmi:id="EAID_3D9C0DE2_9EF7_46a1_BC65_647B1F75686C" visibility="public" addition="EAID_EFEC809D_9120_43c2_90E5_601662CD8EAA"/>
+				<include xmi:type="uml:Include" xmi:id="EAID_A02225AD_4FD9_48ed_82F6_54A18EFA7E97" visibility="public" addition="EAID_7C42DC3C_3B8B_4268_BF96_D3F9923A6AE3"/>
+				<include xmi:type="uml:Include" xmi:id="EAID_D1BC39C0_6D10_4834_93A7_281187EF1E59" visibility="public" addition="EAID_81DEE7AC_1CC6_47e8_9E9F_AEEEE4C41527"/>
+				<include xmi:type="uml:Include" xmi:id="EAID_E94249FF_E5E5_40c1_AD06_E94B55637A8E" visibility="public" addition="EAID_EBB82CC8_70EC_4e92_912F_F1307002132A"/>
+			</packagedElement>
+			<packagedElement xmi:type="uml:UseCase" xmi:id="EAID_460A157E_3D1D_40da_81C2_C3534291975D" name="Modifier client" visibility="public"/>
+			<packagedElement xmi:type="uml:UseCase" xmi:id="EAID_A7394A6C_EFC0_4ea2_B45F_FDCC28ABE594" name="Modifier utilisateur" visibility="public"/>
+			<packagedElement xmi:type="uml:UseCase" xmi:id="EAID_81DEE7AC_1CC6_47e8_9E9F_AEEEE4C41527" name="Modifier véhicule" visibility="public"/>
+			<packagedElement xmi:type="uml:UseCase" xmi:id="EAID_6979095E_7FE8_4b38_8367_B81E0EEEFC0F" name="Rechercher client" visibility="public"/>
+			<packagedElement xmi:type="uml:UseCase" xmi:id="EAID_C5941402_854A_4e32_A8AD_856FF76A84B1" name="Supprimer client" visibility="public"/>
+			<packagedElement xmi:type="uml:UseCase" xmi:id="EAID_A97DBE9C_41F6_46f3_846F_594A0D95659E" name="Supprimer utilisateur" visibility="public"/>
+			<packagedElement xmi:type="uml:UseCase" xmi:id="EAID_EFEC809D_9120_43c2_90E5_601662CD8EAA" name="Supprimer véhicule" visibility="public"/>
+			<packagedElement xmi:type="uml:UseCase" xmi:id="EAID_B0D1498B_0788_42c4_838A_04DEF097A5AB" name="Voir détails client" visibility="public"/>
+			<packagedElement xmi:type="uml:UseCase" xmi:id="EAID_508763DD_56D9_4521_BF89_F505F85592F5" name="Voir historique véhicule" visibility="public"/>
+		</packagedElement>
+		<thecustomprofile:extend base_Extend="EAID_AD30B4F4_1E23_492f_B326_BB75C54D1EDB"/>
+		<thecustomprofile:extend base_Extend="EAID_0B5EB9C0_3990_4754_AC8E_207F2D6A49A2"/>
+		<thecustomprofile:include base_Include="EAID_220A5436_12BA_490a_A416_9D03AB9B34D5"/>
+		<thecustomprofile:include base_Include="EAID_2CF0A1D9_7CBA_476c_95A6_37FAD57FBAA5"/>
+		<thecustomprofile:include base_Include="EAID_68391BD3_1E97_43d4_B041_AFE7AFB23E45"/>
+		<thecustomprofile:include base_Include="EAID_C8A156F3_B5DE_4e25_A34A_AD96AF042069"/>
+		<thecustomprofile:include base_Include="EAID_FEB5EE90_B251_41d1_A3A5_6FB0E36B9AEB"/>
+		<thecustomprofile:include base_Include="EAID_11D0F376_CA50_49ef_B942_A3A2BE03DBB3"/>
+		<thecustomprofile:include base_Include="EAID_8175F5A7_9E2E_431e_AA06_C3E5C4C6415C"/>
+		<thecustomprofile:include base_Include="EAID_5F73D777_F132_46f9_A288_6F71AFE36CFA"/>
+		<thecustomprofile:include base_Include="EAID_7B9525EC_0239_4875_8CFA_ACB83DB22F25"/>
+		<thecustomprofile:include base_Include="EAID_AAAEDD0A_CBAF_44a3_9F40_A5B840C3C780"/>
+		<thecustomprofile:include base_Include="EAID_3D9C0DE2_9EF7_46a1_BC65_647B1F75686C"/>
+		<thecustomprofile:include base_Include="EAID_A02225AD_4FD9_48ed_82F6_54A18EFA7E97"/>
+		<thecustomprofile:include base_Include="EAID_D1BC39C0_6D10_4834_93A7_281187EF1E59"/>
+		<thecustomprofile:include base_Include="EAID_E94249FF_E5E5_40c1_AD06_E94B55637A8E"/>
+	</uml:Model>
+	<xmi:Extension extender="Enterprise Architect" extenderID="6.5">
+		<elements>
+			<element xmi:idref="EAPK_3864ABB6_FE65_4aba_BD29_3280B2C856E6" xmi:type="uml:Package" name="Package1" scope="public">
+				<model package2="EAID_3864ABB6_FE65_4aba_BD29_3280B2C856E6" package="EAPK_CCF1187F_162E_4846_A002_1C42684DE242" tpos="0" ea_localid="2" ea_eleType="package"/>
+				<properties isSpecification="false" sType="Package" nType="0" scope="public"/>
+				<project author="lenovo" version="1.0" phase="1.0" created="2026-04-16 12:07:28" modified="2026-04-16 12:07:28" complexity="1" status="Proposed"/>
+				<code gentype="Java"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="Model"/>
+				<packageproperties version="1.0"/>
+				<paths/>
+				<times created="2026-04-16 12:07:28" modified="2026-04-16 12:07:28"/>
+				<flags iscontrolled="FALSE" isprotected="FALSE" usedtd="FALSE" logxml="FALSE" packageFlags="isModel=1;VICON=3;"/>
+			</element>
+			<element xmi:idref="EAID_2442E5D1_7BA1_4303_A6F5_031642673678" xmi:type="uml:Actor" name="Admin" scope="public">
+				<model package="EAPK_3864ABB6_FE65_4aba_BD29_3280B2C856E6" tpos="0" ea_localid="2" ea_eleType="element"/>
+				<properties isSpecification="false" sType="Actor" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false"/>
+				<project author="lenovo" version="1.0" phase="1.0" created="2026-04-16 12:08:15" modified="2026-04-16 12:09:13" complexity="1" status="Proposed"/>
+				<code gentype="&lt;none&gt;"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="Package1"/>
+				<links>
+					<Generalization xmi:id="EAID_99CF9893_EA6F_453e_846A_36B43FC01F52" start="EAID_2442E5D1_7BA1_4303_A6F5_031642673678" end="EAID_DF1C0B20_0A4A_4f3a_97BC_2EEC84D774AA"/>
+					<Association xmi:id="EAID_B094ACF8_A710_4ccd_B1A4_9030674AFE3B" start="EAID_2442E5D1_7BA1_4303_A6F5_031642673678" end="EAID_C6D1089F_F3B4_4a5c_B2F1_3945EAA59AED"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_DF1C0B20_0A4A_4f3a_97BC_2EEC84D774AA" xmi:type="uml:Actor" name="Receptionniste" scope="public">
+				<model package="EAPK_3864ABB6_FE65_4aba_BD29_3280B2C856E6" tpos="0" ea_localid="8" ea_eleType="element"/>
+				<properties isSpecification="false" sType="Actor" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false"/>
+				<project author="lenovo" version="1.0" phase="1.0" created="2026-04-16 12:15:06" modified="2026-04-16 12:15:14" complexity="1" status="Proposed"/>
+				<code gentype="&lt;none&gt;"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="Package1"/>
+				<links>
+					<Association xmi:id="EAID_356AFE15_C90F_4f02_A60B_8EA6FA923588" start="EAID_DF1C0B20_0A4A_4f3a_97BC_2EEC84D774AA" end="EAID_2949B596_C835_4be5_AF4B_AB091FA68F5F"/>
+					<Association xmi:id="EAID_3AEBA2C3_B2CB_422c_B4EC_0CE21CA43F5A" start="EAID_DF1C0B20_0A4A_4f3a_97BC_2EEC84D774AA" end="EAID_91D3E6A8_2E20_486d_ACC0_1075F9C192A8"/>
+					<Association xmi:id="EAID_5D1403C8_0FFE_4a2b_99A4_5F0BE30D0A79" start="EAID_DF1C0B20_0A4A_4f3a_97BC_2EEC84D774AA" end="EAID_4F32176B_B639_4a07_ABE9_E29CF4C251B4"/>
+					<Association xmi:id="EAID_99D13B0B_D9ED_4a0f_A754_C783E95935F3" start="EAID_DF1C0B20_0A4A_4f3a_97BC_2EEC84D774AA" end="EAID_90911C97_6D75_4dae_80B6_E4DA9065C5B6"/>
+					<Generalization xmi:id="EAID_99CF9893_EA6F_453e_846A_36B43FC01F52" start="EAID_2442E5D1_7BA1_4303_A6F5_031642673678" end="EAID_DF1C0B20_0A4A_4f3a_97BC_2EEC84D774AA"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_56239529_9A42_4c9b_9AFB_D99A4669B4C5" xmi:type="uml:UseCase" name="Ajouter client" scope="public">
+				<model package="EAPK_3864ABB6_FE65_4aba_BD29_3280B2C856E6" tpos="0" ea_localid="7" ea_eleType="element"/>
+				<properties isSpecification="false" sType="UseCase" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false"/>
+				<project author="lenovo" version="1.0" phase="1.0" created="2026-04-16 12:14:24" modified="2026-04-16 12:14:28" complexity="1" status="Proposed"/>
+				<code gentype="&lt;none&gt;"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="Package1"/>
+				<links>
+					<UseCase xmi:id="EAID_2CF0A1D9_7CBA_476c_95A6_37FAD57FBAA5" start="EAID_2949B596_C835_4be5_AF4B_AB091FA68F5F" end="EAID_56239529_9A42_4c9b_9AFB_D99A4669B4C5"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_69DEECFB_C5CA_4bc0_A36B_AF9421364ACF" xmi:type="uml:UseCase" name="Ajouter intervention" scope="public">
+				<model package="EAPK_3864ABB6_FE65_4aba_BD29_3280B2C856E6" tpos="0" ea_localid="17" ea_eleType="element"/>
+				<properties isSpecification="false" sType="UseCase" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false"/>
+				<project author="lenovo" version="1.0" phase="1.0" created="2026-04-16 12:22:17" modified="2026-04-16 12:22:19" complexity="1" status="Proposed"/>
+				<code gentype="&lt;none&gt;"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="Package1"/>
+				<links>
+					<UseCase xmi:id="EAID_8175F5A7_9E2E_431e_AA06_C3E5C4C6415C" start="EAID_91D3E6A8_2E20_486d_ACC0_1075F9C192A8" end="EAID_69DEECFB_C5CA_4bc0_A36B_AF9421364ACF"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_7DC7618B_5B75_483e_87CE_3F486BECFC50" xmi:type="uml:UseCase" name="Ajouter utilisateur" scope="public">
+				<model package="EAPK_3864ABB6_FE65_4aba_BD29_3280B2C856E6" tpos="0" ea_localid="4" ea_eleType="element"/>
+				<properties isSpecification="false" sType="UseCase" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false"/>
+				<project author="lenovo" version="1.0" phase="1.0" created="2026-04-16 12:10:35" modified="2026-04-16 12:10:48" complexity="1" status="Proposed"/>
+				<code gentype="&lt;none&gt;"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="Package1"/>
+				<links>
+					<UseCase xmi:id="EAID_AAAEDD0A_CBAF_44a3_9F40_A5B840C3C780" start="EAID_C6D1089F_F3B4_4a5c_B2F1_3945EAA59AED" end="EAID_7DC7618B_5B75_483e_87CE_3F486BECFC50"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_EBB82CC8_70EC_4e92_912F_F1307002132A" xmi:type="uml:UseCase" name="Ajouter véhicule" scope="public">
+				<model package="EAPK_3864ABB6_FE65_4aba_BD29_3280B2C856E6" tpos="0" ea_localid="13" ea_eleType="element"/>
+				<properties isSpecification="false" sType="UseCase" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false"/>
+				<project author="lenovo" version="1.0" phase="1.0" created="2026-04-16 12:19:36" modified="2026-04-16 12:19:38" complexity="1" status="Proposed"/>
+				<code gentype="&lt;none&gt;"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="Package1"/>
+				<links>
+					<UseCase xmi:id="EAID_E94249FF_E5E5_40c1_AD06_E94B55637A8E" start="EAID_4F32176B_B639_4a07_ABE9_E29CF4C251B4" end="EAID_EBB82CC8_70EC_4e92_912F_F1307002132A"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_7C42DC3C_3B8B_4268_BF96_D3F9923A6AE3" xmi:type="uml:UseCase" name="Associer véhicule à client" scope="public">
+				<model package="EAPK_3864ABB6_FE65_4aba_BD29_3280B2C856E6" tpos="0" ea_localid="16" ea_eleType="element"/>
+				<properties isSpecification="false" sType="UseCase" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false"/>
+				<project author="lenovo" version="1.0" phase="1.0" created="2026-04-16 12:21:47" modified="2026-04-16 12:21:49" complexity="1" status="Proposed"/>
+				<code gentype="&lt;none&gt;"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="Package1"/>
+				<links>
+					<UseCase xmi:id="EAID_A02225AD_4FD9_48ed_82F6_54A18EFA7E97" start="EAID_4F32176B_B639_4a07_ABE9_E29CF4C251B4" end="EAID_7C42DC3C_3B8B_4268_BF96_D3F9923A6AE3"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_90911C97_6D75_4dae_80B6_E4DA9065C5B6" xmi:type="uml:UseCase" name="Consulter tableau de bord" scope="public">
+				<model package="EAPK_3864ABB6_FE65_4aba_BD29_3280B2C856E6" tpos="0" ea_localid="25" ea_eleType="element"/>
+				<properties isSpecification="false" sType="UseCase" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false"/>
+				<project author="lenovo" version="1.0" phase="1.0" created="2026-04-16 12:47:05" modified="2026-04-16 12:47:16" complexity="1" status="Proposed"/>
+				<code gentype="&lt;none&gt;"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="Package1"/>
+				<links>
+					<Association xmi:id="EAID_99D13B0B_D9ED_4a0f_A754_C783E95935F3" start="EAID_DF1C0B20_0A4A_4f3a_97BC_2EEC84D774AA" end="EAID_90911C97_6D75_4dae_80B6_E4DA9065C5B6"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_33E5EBD0_215B_4c9d_8FE8_BFE1E1406D2E" xmi:type="uml:UseCase" name="Filtrer interventions" scope="public">
+				<model package="EAPK_3864ABB6_FE65_4aba_BD29_3280B2C856E6" tpos="0" ea_localid="19" ea_eleType="element"/>
+				<properties isSpecification="false" sType="UseCase" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false"/>
+				<project author="lenovo" version="1.0" phase="1.0" created="2026-04-16 12:22:54" modified="2026-04-16 12:22:55" complexity="1" status="Proposed"/>
+				<code gentype="&lt;none&gt;"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="Package1"/>
+				<links>
+					<UseCase xmi:id="EAID_AD30B4F4_1E23_492f_B326_BB75C54D1EDB" start="EAID_33E5EBD0_215B_4c9d_8FE8_BFE1E1406D2E" end="EAID_508763DD_56D9_4521_BF89_F505F85592F5"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_729D2F70_AEFB_4d04_958C_CC568032E175" xmi:type="uml:UseCase" name="Générer bon d’intervention" scope="public">
+				<model package="EAPK_3864ABB6_FE65_4aba_BD29_3280B2C856E6" tpos="0" ea_localid="20" ea_eleType="element"/>
+				<properties isSpecification="false" sType="UseCase" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false"/>
+				<project author="lenovo" version="1.0" phase="1.0" created="2026-04-16 12:23:14" modified="2026-04-16 12:23:16" complexity="1" status="Proposed"/>
+				<code gentype="&lt;none&gt;"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="Package1"/>
+				<links>
+					<UseCase xmi:id="EAID_0B5EB9C0_3990_4754_AC8E_207F2D6A49A2" start="EAID_729D2F70_AEFB_4d04_958C_CC568032E175" end="EAID_508763DD_56D9_4521_BF89_F505F85592F5"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_2949B596_C835_4be5_AF4B_AB091FA68F5F" xmi:type="uml:UseCase" name="Gérer clients" scope="public">
+				<model package="EAPK_3864ABB6_FE65_4aba_BD29_3280B2C856E6" tpos="0" ea_localid="26" ea_eleType="element"/>
+				<properties isSpecification="false" sType="UseCase" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false"/>
+				<project author="lenovo" version="1.0" phase="1.0" created="2026-04-16 12:49:18" modified="2026-04-16 12:49:31" complexity="1" status="Proposed"/>
+				<code gentype="&lt;none&gt;"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="Package1"/>
+				<links>
+					<UseCase xmi:id="EAID_220A5436_12BA_490a_A416_9D03AB9B34D5" start="EAID_2949B596_C835_4be5_AF4B_AB091FA68F5F" end="EAID_B0D1498B_0788_42c4_838A_04DEF097A5AB"/>
+					<UseCase xmi:id="EAID_2CF0A1D9_7CBA_476c_95A6_37FAD57FBAA5" start="EAID_2949B596_C835_4be5_AF4B_AB091FA68F5F" end="EAID_56239529_9A42_4c9b_9AFB_D99A4669B4C5"/>
+					<UseCase xmi:id="EAID_68391BD3_1E97_43d4_B041_AFE7AFB23E45" start="EAID_2949B596_C835_4be5_AF4B_AB091FA68F5F" end="EAID_460A157E_3D1D_40da_81C2_C3534291975D"/>
+					<UseCase xmi:id="EAID_C8A156F3_B5DE_4e25_A34A_AD96AF042069" start="EAID_2949B596_C835_4be5_AF4B_AB091FA68F5F" end="EAID_6979095E_7FE8_4b38_8367_B81E0EEEFC0F"/>
+					<UseCase xmi:id="EAID_FEB5EE90_B251_41d1_A3A5_6FB0E36B9AEB" start="EAID_2949B596_C835_4be5_AF4B_AB091FA68F5F" end="EAID_C5941402_854A_4e32_A8AD_856FF76A84B1"/>
+					<Association xmi:id="EAID_356AFE15_C90F_4f02_A60B_8EA6FA923588" start="EAID_DF1C0B20_0A4A_4f3a_97BC_2EEC84D774AA" end="EAID_2949B596_C835_4be5_AF4B_AB091FA68F5F"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_91D3E6A8_2E20_486d_ACC0_1075F9C192A8" xmi:type="uml:UseCase" name="Gérer interventions" scope="public">
+				<model package="EAPK_3864ABB6_FE65_4aba_BD29_3280B2C856E6" tpos="0" ea_localid="27" ea_eleType="element"/>
+				<properties isSpecification="false" sType="UseCase" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false"/>
+				<project author="lenovo" version="1.0" phase="1.0" created="2026-04-16 12:56:30" modified="2026-04-16 12:56:46" complexity="1" status="Proposed"/>
+				<code gentype="&lt;none&gt;"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="Package1"/>
+				<links>
+					<UseCase xmi:id="EAID_11D0F376_CA50_49ef_B942_A3A2BE03DBB3" start="EAID_91D3E6A8_2E20_486d_ACC0_1075F9C192A8" end="EAID_508763DD_56D9_4521_BF89_F505F85592F5"/>
+					<UseCase xmi:id="EAID_8175F5A7_9E2E_431e_AA06_C3E5C4C6415C" start="EAID_91D3E6A8_2E20_486d_ACC0_1075F9C192A8" end="EAID_69DEECFB_C5CA_4bc0_A36B_AF9421364ACF"/>
+					<Association xmi:id="EAID_3AEBA2C3_B2CB_422c_B4EC_0CE21CA43F5A" start="EAID_DF1C0B20_0A4A_4f3a_97BC_2EEC84D774AA" end="EAID_91D3E6A8_2E20_486d_ACC0_1075F9C192A8"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_C6D1089F_F3B4_4a5c_B2F1_3945EAA59AED" xmi:type="uml:UseCase" name="Gérer utilisateur" scope="public">
+				<model package="EAPK_3864ABB6_FE65_4aba_BD29_3280B2C856E6" tpos="0" ea_localid="23" ea_eleType="element"/>
+				<properties isSpecification="false" sType="UseCase" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false"/>
+				<project author="lenovo" version="1.0" phase="1.0" created="2026-04-16 12:37:35" modified="2026-04-16 12:38:11" complexity="1" status="Proposed"/>
+				<code gentype="&lt;none&gt;"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="Package1"/>
+				<links>
+					<UseCase xmi:id="EAID_5F73D777_F132_46f9_A288_6F71AFE36CFA" start="EAID_C6D1089F_F3B4_4a5c_B2F1_3945EAA59AED" end="EAID_A7394A6C_EFC0_4ea2_B45F_FDCC28ABE594"/>
+					<UseCase xmi:id="EAID_7B9525EC_0239_4875_8CFA_ACB83DB22F25" start="EAID_C6D1089F_F3B4_4a5c_B2F1_3945EAA59AED" end="EAID_A97DBE9C_41F6_46f3_846F_594A0D95659E"/>
+					<UseCase xmi:id="EAID_AAAEDD0A_CBAF_44a3_9F40_A5B840C3C780" start="EAID_C6D1089F_F3B4_4a5c_B2F1_3945EAA59AED" end="EAID_7DC7618B_5B75_483e_87CE_3F486BECFC50"/>
+					<Association xmi:id="EAID_B094ACF8_A710_4ccd_B1A4_9030674AFE3B" start="EAID_2442E5D1_7BA1_4303_A6F5_031642673678" end="EAID_C6D1089F_F3B4_4a5c_B2F1_3945EAA59AED"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_4F32176B_B639_4a07_ABE9_E29CF4C251B4" xmi:type="uml:UseCase" name="Gérer véhicule" scope="public">
+				<model package="EAPK_3864ABB6_FE65_4aba_BD29_3280B2C856E6" tpos="0" ea_localid="24" ea_eleType="element"/>
+				<properties isSpecification="false" sType="UseCase" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false"/>
+				<project author="lenovo" version="1.0" phase="1.0" created="2026-04-16 12:42:59" modified="2026-04-16 12:43:16" complexity="1" status="Proposed"/>
+				<code gentype="&lt;none&gt;"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="Package1"/>
+				<links>
+					<UseCase xmi:id="EAID_3D9C0DE2_9EF7_46a1_BC65_647B1F75686C" start="EAID_4F32176B_B639_4a07_ABE9_E29CF4C251B4" end="EAID_EFEC809D_9120_43c2_90E5_601662CD8EAA"/>
+					<UseCase xmi:id="EAID_A02225AD_4FD9_48ed_82F6_54A18EFA7E97" start="EAID_4F32176B_B639_4a07_ABE9_E29CF4C251B4" end="EAID_7C42DC3C_3B8B_4268_BF96_D3F9923A6AE3"/>
+					<UseCase xmi:id="EAID_D1BC39C0_6D10_4834_93A7_281187EF1E59" start="EAID_4F32176B_B639_4a07_ABE9_E29CF4C251B4" end="EAID_81DEE7AC_1CC6_47e8_9E9F_AEEEE4C41527"/>
+					<UseCase xmi:id="EAID_E94249FF_E5E5_40c1_AD06_E94B55637A8E" start="EAID_4F32176B_B639_4a07_ABE9_E29CF4C251B4" end="EAID_EBB82CC8_70EC_4e92_912F_F1307002132A"/>
+					<Association xmi:id="EAID_5D1403C8_0FFE_4a2b_99A4_5F0BE30D0A79" start="EAID_DF1C0B20_0A4A_4f3a_97BC_2EEC84D774AA" end="EAID_4F32176B_B639_4a07_ABE9_E29CF4C251B4"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_460A157E_3D1D_40da_81C2_C3534291975D" xmi:type="uml:UseCase" name="Modifier client" scope="public">
+				<model package="EAPK_3864ABB6_FE65_4aba_BD29_3280B2C856E6" tpos="0" ea_localid="9" ea_eleType="element"/>
+				<properties isSpecification="false" sType="UseCase" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false"/>
+				<project author="lenovo" version="1.0" phase="1.0" created="2026-04-16 12:17:21" modified="2026-04-16 12:17:29" complexity="1" status="Proposed"/>
+				<code gentype="&lt;none&gt;"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="Package1"/>
+				<links>
+					<UseCase xmi:id="EAID_68391BD3_1E97_43d4_B041_AFE7AFB23E45" start="EAID_2949B596_C835_4be5_AF4B_AB091FA68F5F" end="EAID_460A157E_3D1D_40da_81C2_C3534291975D"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_A7394A6C_EFC0_4ea2_B45F_FDCC28ABE594" xmi:type="uml:UseCase" name="Modifier utilisateur" scope="public">
+				<model package="EAPK_3864ABB6_FE65_4aba_BD29_3280B2C856E6" tpos="0" ea_localid="5" ea_eleType="element"/>
+				<properties isSpecification="false" sType="UseCase" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false"/>
+				<project author="lenovo" version="1.0" phase="1.0" created="2026-04-16 12:11:11" modified="2026-04-16 12:11:16" complexity="1" status="Proposed"/>
+				<code gentype="&lt;none&gt;"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="Package1"/>
+				<links>
+					<UseCase xmi:id="EAID_5F73D777_F132_46f9_A288_6F71AFE36CFA" start="EAID_C6D1089F_F3B4_4a5c_B2F1_3945EAA59AED" end="EAID_A7394A6C_EFC0_4ea2_B45F_FDCC28ABE594"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_81DEE7AC_1CC6_47e8_9E9F_AEEEE4C41527" xmi:type="uml:UseCase" name="Modifier véhicule" scope="public">
+				<model package="EAPK_3864ABB6_FE65_4aba_BD29_3280B2C856E6" tpos="0" ea_localid="14" ea_eleType="element"/>
+				<properties isSpecification="false" sType="UseCase" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false"/>
+				<project author="lenovo" version="1.0" phase="1.0" created="2026-04-16 12:19:59" modified="2026-04-16 12:20:01" complexity="1" status="Proposed"/>
+				<code gentype="&lt;none&gt;"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="Package1"/>
+				<links>
+					<UseCase xmi:id="EAID_D1BC39C0_6D10_4834_93A7_281187EF1E59" start="EAID_4F32176B_B639_4a07_ABE9_E29CF4C251B4" end="EAID_81DEE7AC_1CC6_47e8_9E9F_AEEEE4C41527"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_6979095E_7FE8_4b38_8367_B81E0EEEFC0F" xmi:type="uml:UseCase" name="Rechercher client" scope="public">
+				<model package="EAPK_3864ABB6_FE65_4aba_BD29_3280B2C856E6" tpos="0" ea_localid="11" ea_eleType="element"/>
+				<properties isSpecification="false" sType="UseCase" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false"/>
+				<project author="lenovo" version="1.0" phase="1.0" created="2026-04-16 12:18:23" modified="2026-04-16 12:18:26" complexity="1" status="Proposed"/>
+				<code gentype="&lt;none&gt;"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="Package1"/>
+				<links>
+					<UseCase xmi:id="EAID_C8A156F3_B5DE_4e25_A34A_AD96AF042069" start="EAID_2949B596_C835_4be5_AF4B_AB091FA68F5F" end="EAID_6979095E_7FE8_4b38_8367_B81E0EEEFC0F"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_C5941402_854A_4e32_A8AD_856FF76A84B1" xmi:type="uml:UseCase" name="Supprimer client" scope="public">
+				<model package="EAPK_3864ABB6_FE65_4aba_BD29_3280B2C856E6" tpos="0" ea_localid="10" ea_eleType="element"/>
+				<properties isSpecification="false" sType="UseCase" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false"/>
+				<project author="lenovo" version="1.0" phase="1.0" created="2026-04-16 12:17:48" modified="2026-04-16 12:17:50" complexity="1" status="Proposed"/>
+				<code gentype="&lt;none&gt;"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="Package1"/>
+				<links>
+					<UseCase xmi:id="EAID_FEB5EE90_B251_41d1_A3A5_6FB0E36B9AEB" start="EAID_2949B596_C835_4be5_AF4B_AB091FA68F5F" end="EAID_C5941402_854A_4e32_A8AD_856FF76A84B1"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_A97DBE9C_41F6_46f3_846F_594A0D95659E" xmi:type="uml:UseCase" name="Supprimer utilisateur" scope="public">
+				<model package="EAPK_3864ABB6_FE65_4aba_BD29_3280B2C856E6" tpos="0" ea_localid="6" ea_eleType="element"/>
+				<properties isSpecification="false" sType="UseCase" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false"/>
+				<project author="lenovo" version="1.0" phase="1.0" created="2026-04-16 12:13:53" modified="2026-04-16 12:13:56" complexity="1" status="Proposed"/>
+				<code gentype="&lt;none&gt;"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="Package1"/>
+				<links>
+					<UseCase xmi:id="EAID_7B9525EC_0239_4875_8CFA_ACB83DB22F25" start="EAID_C6D1089F_F3B4_4a5c_B2F1_3945EAA59AED" end="EAID_A97DBE9C_41F6_46f3_846F_594A0D95659E"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_EFEC809D_9120_43c2_90E5_601662CD8EAA" xmi:type="uml:UseCase" name="Supprimer véhicule" scope="public">
+				<model package="EAPK_3864ABB6_FE65_4aba_BD29_3280B2C856E6" tpos="0" ea_localid="15" ea_eleType="element"/>
+				<properties isSpecification="false" sType="UseCase" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false"/>
+				<project author="lenovo" version="1.0" phase="1.0" created="2026-04-16 12:21:19" modified="2026-04-16 12:21:22" complexity="1" status="Proposed"/>
+				<code gentype="&lt;none&gt;"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="Package1"/>
+				<links>
+					<UseCase xmi:id="EAID_3D9C0DE2_9EF7_46a1_BC65_647B1F75686C" start="EAID_4F32176B_B639_4a07_ABE9_E29CF4C251B4" end="EAID_EFEC809D_9120_43c2_90E5_601662CD8EAA"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_B0D1498B_0788_42c4_838A_04DEF097A5AB" xmi:type="uml:UseCase" name="Voir détails client" scope="public">
+				<model package="EAPK_3864ABB6_FE65_4aba_BD29_3280B2C856E6" tpos="0" ea_localid="12" ea_eleType="element"/>
+				<properties isSpecification="false" sType="UseCase" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false"/>
+				<project author="lenovo" version="1.0" phase="1.0" created="2026-04-16 12:18:49" modified="2026-04-16 12:18:51" complexity="1" status="Proposed"/>
+				<code gentype="&lt;none&gt;"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="Package1"/>
+				<links>
+					<UseCase xmi:id="EAID_220A5436_12BA_490a_A416_9D03AB9B34D5" start="EAID_2949B596_C835_4be5_AF4B_AB091FA68F5F" end="EAID_B0D1498B_0788_42c4_838A_04DEF097A5AB"/>
+				</links>
+			</element>
+			<element xmi:idref="EAID_508763DD_56D9_4521_BF89_F505F85592F5" xmi:type="uml:UseCase" name="Voir historique véhicule" scope="public">
+				<model package="EAPK_3864ABB6_FE65_4aba_BD29_3280B2C856E6" tpos="0" ea_localid="18" ea_eleType="element"/>
+				<properties isSpecification="false" sType="UseCase" nType="0" scope="public" isRoot="false" isLeaf="false" isAbstract="false"/>
+				<project author="lenovo" version="1.0" phase="1.0" created="2026-04-16 12:22:36" modified="2026-04-16 12:22:38" complexity="1" status="Proposed"/>
+				<code gentype="&lt;none&gt;"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="Package1"/>
+				<links>
+					<UseCase xmi:id="EAID_0B5EB9C0_3990_4754_AC8E_207F2D6A49A2" start="EAID_729D2F70_AEFB_4d04_958C_CC568032E175" end="EAID_508763DD_56D9_4521_BF89_F505F85592F5"/>
+					<UseCase xmi:id="EAID_11D0F376_CA50_49ef_B942_A3A2BE03DBB3" start="EAID_91D3E6A8_2E20_486d_ACC0_1075F9C192A8" end="EAID_508763DD_56D9_4521_BF89_F505F85592F5"/>
+					<UseCase xmi:id="EAID_AD30B4F4_1E23_492f_B326_BB75C54D1EDB" start="EAID_33E5EBD0_215B_4c9d_8FE8_BFE1E1406D2E" end="EAID_508763DD_56D9_4521_BF89_F505F85592F5"/>
+				</links>
+			</element>
+		</elements>
+		<connectors>
+			<connector xmi:idref="EAID_99CF9893_EA6F_453e_846A_36B43FC01F52">
+				<source xmi:idref="EAID_2442E5D1_7BA1_4303_A6F5_031642673678">
+					<model ea_localid="2" type="Actor" name="Admin"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_DF1C0B20_0A4A_4f3a_97BC_2EEC84D774AA">
+					<model ea_localid="8" type="Actor" name="Receptionniste"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="23"/>
+				<properties ea_type="Generalization" direction="Source -&gt; Destination"/>
+				<parameterSubstitutions/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels/>
+				<extendedProperties virtualInheritance="0"/>
+				<style/>
+				<xrefs/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_B094ACF8_A710_4ccd_B1A4_9030674AFE3B">
+				<source xmi:idref="EAID_2442E5D1_7BA1_4303_A6F5_031642673678">
+					<model ea_localid="2" type="Actor" name="Admin"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Unspecified;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_C6D1089F_F3B4_4a5c_B2F1_3945EAA59AED">
+					<model ea_localid="23" type="UseCase" name="Gérer utilisateur"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Unspecified;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="1"/>
+				<properties ea_type="Association" direction="Unspecified"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<parameterSubstitutions/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels/>
+				<extendedProperties virtualInheritance="0"/>
+				<style/>
+				<xrefs/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_356AFE15_C90F_4f02_A60B_8EA6FA923588">
+				<source xmi:idref="EAID_DF1C0B20_0A4A_4f3a_97BC_2EEC84D774AA">
+					<model ea_localid="8" type="Actor" name="Receptionniste"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Unspecified;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_2949B596_C835_4be5_AF4B_AB091FA68F5F">
+					<model ea_localid="26" type="UseCase" name="Gérer clients"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Unspecified;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="11"/>
+				<properties ea_type="Association" direction="Unspecified"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<parameterSubstitutions/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels/>
+				<extendedProperties virtualInheritance="0"/>
+				<style/>
+				<xrefs/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_3AEBA2C3_B2CB_422c_B4EC_0CE21CA43F5A">
+				<source xmi:idref="EAID_DF1C0B20_0A4A_4f3a_97BC_2EEC84D774AA">
+					<model ea_localid="8" type="Actor" name="Receptionniste"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Unspecified;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_91D3E6A8_2E20_486d_ACC0_1075F9C192A8">
+					<model ea_localid="27" type="UseCase" name="Gérer interventions"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Unspecified;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="17"/>
+				<properties ea_type="Association" direction="Unspecified"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<parameterSubstitutions/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels/>
+				<extendedProperties virtualInheritance="0"/>
+				<style/>
+				<xrefs/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_5D1403C8_0FFE_4a2b_99A4_5F0BE30D0A79">
+				<source xmi:idref="EAID_DF1C0B20_0A4A_4f3a_97BC_2EEC84D774AA">
+					<model ea_localid="8" type="Actor" name="Receptionniste"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Unspecified;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_4F32176B_B639_4a07_ABE9_E29CF4C251B4">
+					<model ea_localid="24" type="UseCase" name="Gérer véhicule"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Unspecified;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="6"/>
+				<properties ea_type="Association" direction="Unspecified"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<parameterSubstitutions/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels/>
+				<extendedProperties virtualInheritance="0"/>
+				<style/>
+				<xrefs/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_99D13B0B_D9ED_4a0f_A754_C783E95935F3">
+				<source xmi:idref="EAID_DF1C0B20_0A4A_4f3a_97BC_2EEC84D774AA">
+					<model ea_localid="8" type="Actor" name="Receptionniste"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Unspecified;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_90911C97_6D75_4dae_80B6_E4DA9065C5B6">
+					<model ea_localid="25" type="UseCase" name="Consulter tableau de bord"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Unspecified;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="10"/>
+				<properties ea_type="Association" direction="Unspecified"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<parameterSubstitutions/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels/>
+				<extendedProperties virtualInheritance="0"/>
+				<style/>
+				<xrefs/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_2CF0A1D9_7CBA_476c_95A6_37FAD57FBAA5">
+				<source xmi:idref="EAID_2949B596_C835_4be5_AF4B_AB091FA68F5F">
+					<model ea_localid="26" type="UseCase" name="Gérer clients"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_56239529_9A42_4c9b_9AFB_D99A4669B4C5">
+					<model ea_localid="7" type="UseCase" name="Ajouter client"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="12"/>
+				<properties ea_type="UseCase" subtype="Includes" stereotype="include" direction="Source -&gt; Destination"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels mb=" &#xA;«include»"/>
+				<extendedProperties conditional=" &#xA;«include»" virtualInheritance="0"/>
+				<style/>
+				<xrefs value="$XREFPROP=$XID={49D7C175-49BB-48ad-9459-1D905125549C}$XID;$NAM=Stereotypes$NAM;$TYP=connector property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=include;@ENDSTEREO;$DES;$CLT={2CF0A1D9-7CBA-476c-95A6-37FAD57FBAA5}$CLT;$SUP=&lt;none&gt;$SUP;$ENDXREF;"/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_8175F5A7_9E2E_431e_AA06_C3E5C4C6415C">
+				<source xmi:idref="EAID_91D3E6A8_2E20_486d_ACC0_1075F9C192A8">
+					<model ea_localid="27" type="UseCase" name="Gérer interventions"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_69DEECFB_C5CA_4bc0_A36B_AF9421364ACF">
+					<model ea_localid="17" type="UseCase" name="Ajouter intervention"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="18"/>
+				<properties ea_type="UseCase" subtype="Includes" stereotype="include" direction="Source -&gt; Destination"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels mb=" &#xA;«include»"/>
+				<extendedProperties conditional=" &#xA;«include»" virtualInheritance="0"/>
+				<style/>
+				<xrefs value="$XREFPROP=$XID={A73FE93E-418E-49e8-BC63-92396CD34DD9}$XID;$NAM=Stereotypes$NAM;$TYP=connector property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=include;@ENDSTEREO;$DES;$CLT={8175F5A7-9E2E-431e-AA06-C3E5C4C6415C}$CLT;$SUP=&lt;none&gt;$SUP;$ENDXREF;"/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_AAAEDD0A_CBAF_44a3_9F40_A5B840C3C780">
+				<source xmi:idref="EAID_C6D1089F_F3B4_4a5c_B2F1_3945EAA59AED">
+					<model ea_localid="23" type="UseCase" name="Gérer utilisateur"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_7DC7618B_5B75_483e_87CE_3F486BECFC50">
+					<model ea_localid="4" type="UseCase" name="Ajouter utilisateur"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="2"/>
+				<properties ea_type="UseCase" subtype="Includes" stereotype="include" direction="Source -&gt; Destination"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels mb=" &#xA;«include»"/>
+				<extendedProperties conditional=" &#xA;«include»" virtualInheritance="0"/>
+				<style/>
+				<xrefs value="$XREFPROP=$XID={BE10334B-57B7-4399-ADFD-8C6C191AF4ED}$XID;$NAM=Stereotypes$NAM;$TYP=connector property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=include;GUID={E8EF09FC-2A9E-455c-8D9B-0A6FBF10F0CF};@ENDSTEREO;$DES;$CLT={AAAEDD0A-CBAF-44a3-9F40-A5B840C3C780}$CLT;$SUP=&lt;none&gt;$SUP;$ENDXREF;"/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_E94249FF_E5E5_40c1_AD06_E94B55637A8E">
+				<source xmi:idref="EAID_4F32176B_B639_4a07_ABE9_E29CF4C251B4">
+					<model ea_localid="24" type="UseCase" name="Gérer véhicule"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_EBB82CC8_70EC_4e92_912F_F1307002132A">
+					<model ea_localid="13" type="UseCase" name="Ajouter véhicule"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="5"/>
+				<properties ea_type="UseCase" subtype="Includes" stereotype="include" direction="Source -&gt; Destination"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels mb=" &#xA;«include»"/>
+				<extendedProperties conditional=" &#xA;«include»" virtualInheritance="0"/>
+				<style/>
+				<xrefs value="$XREFPROP=$XID={33FA4053-0BF5-4a55-8621-4CC4581C9A25}$XID;$NAM=Stereotypes$NAM;$TYP=connector property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=include;@ENDSTEREO;$DES;$CLT={E94249FF-E5E5-40c1-AD06-E94B55637A8E}$CLT;$SUP=&lt;none&gt;$SUP;$ENDXREF;"/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_A02225AD_4FD9_48ed_82F6_54A18EFA7E97">
+				<source xmi:idref="EAID_4F32176B_B639_4a07_ABE9_E29CF4C251B4">
+					<model ea_localid="24" type="UseCase" name="Gérer véhicule"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_7C42DC3C_3B8B_4268_BF96_D3F9923A6AE3">
+					<model ea_localid="16" type="UseCase" name="Associer véhicule à client"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="9"/>
+				<properties ea_type="UseCase" subtype="Includes" stereotype="include" direction="Source -&gt; Destination"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels mb=" &#xA;«include»"/>
+				<extendedProperties conditional=" &#xA;«include»" virtualInheritance="0"/>
+				<style/>
+				<xrefs value="$XREFPROP=$XID={176418F9-851A-4906-9214-48CE76050809}$XID;$NAM=Stereotypes$NAM;$TYP=connector property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=include;@ENDSTEREO;$DES;$CLT={A02225AD-4FD9-48ed-82F6-54A18EFA7E97}$CLT;$SUP=&lt;none&gt;$SUP;$ENDXREF;"/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_AD30B4F4_1E23_492f_B326_BB75C54D1EDB">
+				<source xmi:idref="EAID_33E5EBD0_215B_4c9d_8FE8_BFE1E1406D2E">
+					<model ea_localid="19" type="UseCase" name="Filtrer interventions"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_508763DD_56D9_4521_BF89_F505F85592F5">
+					<model ea_localid="18" type="UseCase" name="Voir historique véhicule"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="21"/>
+				<properties ea_type="UseCase" subtype="Extends" stereotype="extend" direction="Source -&gt; Destination"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels mb=" &#xA;«extend»"/>
+				<extendedProperties virtualInheritance="0"/>
+				<style/>
+				<xrefs value="$XREFPROP=$XID={429C7E33-9BA7-4454-9F0B-9F89FA96963C}$XID;$NAM=Stereotypes$NAM;$TYP=connector property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=extend;@ENDSTEREO;$DES;$CLT={AD30B4F4-1E23-492f-B326-BB75C54D1EDB}$CLT;$SUP=&lt;none&gt;$SUP;$ENDXREF;"/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_0B5EB9C0_3990_4754_AC8E_207F2D6A49A2">
+				<source xmi:idref="EAID_729D2F70_AEFB_4d04_958C_CC568032E175">
+					<model ea_localid="20" type="UseCase" name="Générer bon d’intervention"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_508763DD_56D9_4521_BF89_F505F85592F5">
+					<model ea_localid="18" type="UseCase" name="Voir historique véhicule"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="22"/>
+				<properties ea_type="UseCase" subtype="Extends" stereotype="extend" direction="Source -&gt; Destination"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels mb=" &#xA;«extend»"/>
+				<extendedProperties virtualInheritance="0"/>
+				<style/>
+				<xrefs value="$XREFPROP=$XID={EE479024-AB18-4e3e-9EEC-B132F9656D6D}$XID;$NAM=Stereotypes$NAM;$TYP=connector property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=extend;@ENDSTEREO;$DES;$CLT={0B5EB9C0-3990-4754-AC8E-207F2D6A49A2}$CLT;$SUP=&lt;none&gt;$SUP;$ENDXREF;"/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_220A5436_12BA_490a_A416_9D03AB9B34D5">
+				<source xmi:idref="EAID_2949B596_C835_4be5_AF4B_AB091FA68F5F">
+					<model ea_localid="26" type="UseCase" name="Gérer clients"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_B0D1498B_0788_42c4_838A_04DEF097A5AB">
+					<model ea_localid="12" type="UseCase" name="Voir détails client"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="16"/>
+				<properties ea_type="UseCase" subtype="Includes" stereotype="include" direction="Source -&gt; Destination"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels mb=" &#xA;«include»"/>
+				<extendedProperties conditional=" &#xA;«include»" virtualInheritance="0"/>
+				<style/>
+				<xrefs value="$XREFPROP=$XID={42B66E0E-D14E-428e-B9D5-76FAB9296F59}$XID;$NAM=Stereotypes$NAM;$TYP=connector property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=include;@ENDSTEREO;$DES;$CLT={220A5436-12BA-490a-A416-9D03AB9B34D5}$CLT;$SUP=&lt;none&gt;$SUP;$ENDXREF;"/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_68391BD3_1E97_43d4_B041_AFE7AFB23E45">
+				<source xmi:idref="EAID_2949B596_C835_4be5_AF4B_AB091FA68F5F">
+					<model ea_localid="26" type="UseCase" name="Gérer clients"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_460A157E_3D1D_40da_81C2_C3534291975D">
+					<model ea_localid="9" type="UseCase" name="Modifier client"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="13"/>
+				<properties ea_type="UseCase" subtype="Includes" stereotype="include" direction="Source -&gt; Destination"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels mb=" &#xA;«include»"/>
+				<extendedProperties conditional=" &#xA;«include»" virtualInheritance="0"/>
+				<style/>
+				<xrefs value="$XREFPROP=$XID={25437D34-309C-47ae-8605-66EA4F157018}$XID;$NAM=Stereotypes$NAM;$TYP=connector property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=include;@ENDSTEREO;$DES;$CLT={68391BD3-1E97-43d4-B041-AFE7AFB23E45}$CLT;$SUP=&lt;none&gt;$SUP;$ENDXREF;"/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_C8A156F3_B5DE_4e25_A34A_AD96AF042069">
+				<source xmi:idref="EAID_2949B596_C835_4be5_AF4B_AB091FA68F5F">
+					<model ea_localid="26" type="UseCase" name="Gérer clients"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_6979095E_7FE8_4b38_8367_B81E0EEEFC0F">
+					<model ea_localid="11" type="UseCase" name="Rechercher client"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="15"/>
+				<properties ea_type="UseCase" subtype="Includes" stereotype="include" direction="Source -&gt; Destination"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels mb=" &#xA;«include»"/>
+				<extendedProperties conditional=" &#xA;«include»" virtualInheritance="0"/>
+				<style/>
+				<xrefs value="$XREFPROP=$XID={9154E680-B484-4476-86E7-844789F1C2BE}$XID;$NAM=Stereotypes$NAM;$TYP=connector property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=include;@ENDSTEREO;$DES;$CLT={C8A156F3-B5DE-4e25-A34A-AD96AF042069}$CLT;$SUP=&lt;none&gt;$SUP;$ENDXREF;"/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_FEB5EE90_B251_41d1_A3A5_6FB0E36B9AEB">
+				<source xmi:idref="EAID_2949B596_C835_4be5_AF4B_AB091FA68F5F">
+					<model ea_localid="26" type="UseCase" name="Gérer clients"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_C5941402_854A_4e32_A8AD_856FF76A84B1">
+					<model ea_localid="10" type="UseCase" name="Supprimer client"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="14"/>
+				<properties ea_type="UseCase" subtype="Includes" stereotype="include" direction="Source -&gt; Destination"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels mb=" &#xA;«include»"/>
+				<extendedProperties conditional=" &#xA;«include»" virtualInheritance="0"/>
+				<style/>
+				<xrefs value="$XREFPROP=$XID={49A2EDCA-4AF0-4426-BD4F-E14201CF1586}$XID;$NAM=Stereotypes$NAM;$TYP=connector property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=include;@ENDSTEREO;$DES;$CLT={FEB5EE90-B251-41d1-A3A5-6FB0E36B9AEB}$CLT;$SUP=&lt;none&gt;$SUP;$ENDXREF;"/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_11D0F376_CA50_49ef_B942_A3A2BE03DBB3">
+				<source xmi:idref="EAID_91D3E6A8_2E20_486d_ACC0_1075F9C192A8">
+					<model ea_localid="27" type="UseCase" name="Gérer interventions"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_508763DD_56D9_4521_BF89_F505F85592F5">
+					<model ea_localid="18" type="UseCase" name="Voir historique véhicule"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="19"/>
+				<properties ea_type="UseCase" subtype="Includes" stereotype="include" direction="Source -&gt; Destination"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels mb=" &#xA;«include»"/>
+				<extendedProperties conditional=" &#xA;«include»" virtualInheritance="0"/>
+				<style/>
+				<xrefs value="$XREFPROP=$XID={8757CED4-2D63-441b-910C-1A8DD5619625}$XID;$NAM=Stereotypes$NAM;$TYP=connector property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=include;@ENDSTEREO;$DES;$CLT={11D0F376-CA50-49ef-B942-A3A2BE03DBB3}$CLT;$SUP=&lt;none&gt;$SUP;$ENDXREF;"/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_5F73D777_F132_46f9_A288_6F71AFE36CFA">
+				<source xmi:idref="EAID_C6D1089F_F3B4_4a5c_B2F1_3945EAA59AED">
+					<model ea_localid="23" type="UseCase" name="Gérer utilisateur"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_A7394A6C_EFC0_4ea2_B45F_FDCC28ABE594">
+					<model ea_localid="5" type="UseCase" name="Modifier utilisateur"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="3"/>
+				<properties ea_type="UseCase" subtype="Includes" stereotype="include" direction="Source -&gt; Destination"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels mb=" &#xA;«include»"/>
+				<extendedProperties conditional=" &#xA;«include»" virtualInheritance="0"/>
+				<style/>
+				<xrefs value="$XREFPROP=$XID={680D82F4-E623-481d-A704-243CE56CB130}$XID;$NAM=Stereotypes$NAM;$TYP=connector property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=include;@ENDSTEREO;$DES;$CLT={5F73D777-F132-46f9-A288-6F71AFE36CFA}$CLT;$SUP=&lt;none&gt;$SUP;$ENDXREF;"/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_7B9525EC_0239_4875_8CFA_ACB83DB22F25">
+				<source xmi:idref="EAID_C6D1089F_F3B4_4a5c_B2F1_3945EAA59AED">
+					<model ea_localid="23" type="UseCase" name="Gérer utilisateur"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_A97DBE9C_41F6_46f3_846F_594A0D95659E">
+					<model ea_localid="6" type="UseCase" name="Supprimer utilisateur"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="4"/>
+				<properties ea_type="UseCase" subtype="Includes" stereotype="include" direction="Source -&gt; Destination"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels mb=" &#xA;«include»"/>
+				<extendedProperties conditional=" &#xA;«include»" virtualInheritance="0"/>
+				<style/>
+				<xrefs value="$XREFPROP=$XID={BCB2BC88-956B-4588-96AA-F8CA6C74D135}$XID;$NAM=Stereotypes$NAM;$TYP=connector property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=include;@ENDSTEREO;$DES;$CLT={7B9525EC-0239-4875-8CFA-ACB83DB22F25}$CLT;$SUP=&lt;none&gt;$SUP;$ENDXREF;"/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_3D9C0DE2_9EF7_46a1_BC65_647B1F75686C">
+				<source xmi:idref="EAID_4F32176B_B639_4a07_ABE9_E29CF4C251B4">
+					<model ea_localid="24" type="UseCase" name="Gérer véhicule"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_EFEC809D_9120_43c2_90E5_601662CD8EAA">
+					<model ea_localid="15" type="UseCase" name="Supprimer véhicule"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="8"/>
+				<properties ea_type="UseCase" subtype="Includes" stereotype="include" direction="Source -&gt; Destination"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels mb=" &#xA;«include»"/>
+				<extendedProperties conditional=" &#xA;«include»" virtualInheritance="0"/>
+				<style/>
+				<xrefs value="$XREFPROP=$XID={3E5568E4-3C86-4244-838D-9D9A7E78F6E3}$XID;$NAM=Stereotypes$NAM;$TYP=connector property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=include;@ENDSTEREO;$DES;$CLT={3D9C0DE2-9EF7-46a1-BC65-647B1F75686C}$CLT;$SUP=&lt;none&gt;$SUP;$ENDXREF;"/>
+				<tags/>
+			</connector>
+			<connector xmi:idref="EAID_D1BC39C0_6D10_4834_93A7_281187EF1E59">
+				<source xmi:idref="EAID_4F32176B_B639_4a07_ABE9_E29CF4C251B4">
+					<model ea_localid="24" type="UseCase" name="Gérer véhicule"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Non-Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_81DEE7AC_1CC6_47e8_9E9F_AEEEE4C41527">
+					<model ea_localid="14" type="UseCase" name="Modifier véhicule"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;Owned=0;Navigable=Navigable;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="7"/>
+				<properties ea_type="UseCase" subtype="Includes" stereotype="include" direction="Source -&gt; Destination"/>
+				<modifiers isRoot="false" isLeaf="false"/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels mb=" &#xA;«include»"/>
+				<extendedProperties conditional=" &#xA;«include»" virtualInheritance="0"/>
+				<style/>
+				<xrefs value="$XREFPROP=$XID={683951C3-E77C-49f5-BF17-097A29CC564C}$XID;$NAM=Stereotypes$NAM;$TYP=connector property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=include;@ENDSTEREO;$DES;$CLT={D1BC39C0-6D10-4834-93A7-281187EF1E59}$CLT;$SUP=&lt;none&gt;$SUP;$ENDXREF;"/>
+				<tags/>
+			</connector>
+		</connectors>
+		<primitivetypes>
+			<packagedElement xmi:type="uml:Package" xmi:id="EAPrimitiveTypesPackage" name="EA_PrimitiveTypes_Package" visibility="public"/>
+		</primitivetypes>
+		<profiles>
+			<uml:Profile xmi:version="2.1" xmlns:uml="http://schema.omg.org/spec/UML/2.1/" xmlns:xmi="http://schema.omg.org/spec/XMI/2.1" xmi:id="thecustomprofile" nsPrefix="thecustomprofile" name="thecustomprofile" metamodelReference="mmref01">
+				<ownedComment xmi:type="uml:Comment" xmi:id="comment01" annotatedElement="thecustomprofile">
+					<body> Version:1.0</body>
+				</ownedComment>
+				<packageImport xmi:id="mmref01">
+					<importedPackage href="http://schema.omg.org/spec/UML/2.1/"/>
+				</packageImport>
+				<packagedElement xmi:type="uml:Stereotype" xmi:id="extend" name="extend">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="extend-base_Extend" name="base_Extend" association="Extend_extend">
+						<type href="http://schema.omg.org/spec/UML/2.1/Extend"/>
+					</ownedAttribute>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Extension" xmi:id="Extend_extend" name="A_Extend_extend" memberEnd="extension_extend extend-base_Extend">
+					<ownedEnd xmi:id="extension_extend" name="extension_extend" type="extend" isComposite="true" lower="0" upper="1" memberEnd="extension_extend extend-base_Extend"/>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Stereotype" xmi:id="include" name="include">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="include-base_Include" name="base_Include" association="Include_include">
+						<type href="http://schema.omg.org/spec/UML/2.1/Include"/>
+					</ownedAttribute>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Extension" xmi:id="Include_include" name="A_Include_include" memberEnd="extension_include include-base_Include">
+					<ownedEnd xmi:id="extension_include" name="extension_include" type="include" isComposite="true" lower="0" upper="1" memberEnd="extension_include include-base_Include"/>
+				</packagedElement>
+			</uml:Profile>
+		</profiles>
+		<diagrams>
+			<diagram xmi:id="EAID_BF78916D_4395_4d32_81C9_B28AF1E1D0C0">
+				<model package="EAPK_3864ABB6_FE65_4aba_BD29_3280B2C856E6" localID="1" owner="EAPK_3864ABB6_FE65_4aba_BD29_3280B2C856E6"/>
+				<properties name="Package1" type="Use Case"/>
+				<project author="lenovo" version="1.0" created="2026-04-16 12:07:34" modified="2026-04-16 13:01:43"/>
+				<style1 value="ShowPrivate=1;ShowProtected=1;ShowPublic=1;HideRelationships=0;Locked=0;Border=1;HighlightForeign=1;PackageContents=1;SequenceNotes=0;ScalePrintImage=0;PPgs.cx=0;PPgs.cy=0;DocSize.cx=827;DocSize.cy=1169;ShowDetails=0;Orientation=P;Zoom=100;ShowTags=0;OpParams=1;VisibleAttributeDetail=0;ShowOpRetType=1;ShowIcons=1;CollabNums=0;HideProps=0;ShowReqs=0;ShowCons=0;PaperSize=9;HideParents=0;UseAlias=0;HideAtts=0;HideOps=0;HideStereo=0;HideElemStereo=0;ShowTests=0;ShowMaint=0;ConnectorNotation=UML 2.1;ExplicitNavigability=0;ShowShape=1;AllDockable=0;AdvancedElementProps=1;AdvancedFeatureProps=1;AdvancedConnectorProps=1;m_bElementClassifier=1;SPT=1;ShowNotes=0;SuppressBrackets=0;SuppConnectorLabels=0;PrintPageHeadFoot=0;ShowAsList=0;"/>
+				<style2 value="ExcludeRTF=0;DocAll=0;HideQuals=0;AttPkg=1;ShowTests=0;ShowMaint=0;SuppressFOC=1;MatrixActive=0;SwimlanesActive=1;KanbanActive=0;MatrixLineWidth=1;MatrixLineClr=0;MatrixLocked=0;TConnectorNotation=UML 2.1;TExplicitNavigability=0;AdvancedElementProps=1;AdvancedFeatureProps=1;AdvancedConnectorProps=1;m_bElementClassifier=1;SPT=1;MDGDgm=;STBLDgm=;ShowNotes=0;VisibleAttributeDetail=0;ShowOpRetType=1;SuppressBrackets=0;SuppConnectorLabels=0;PrintPageHeadFoot=0;ShowAsList=0;SuppressedCompartments=;Theme=:119;SaveTag=93FC443D;"/>
+				<swimlanes value="locked=false;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;fcol=0;tcol=-1;ofCol=-1;ufCol=-1;hl=0;ufh=0;hh=0;cls=0;bw=0;hli=0;SwimlaneFont=lfh:-13,lfw:0,lfi:0,lfu:0,lfs:0,lfface:Calibri,lfe:0,lfo:0,lfchar:1,lfop:0,lfcp:0,lfq:0,lfpf=0,lfWidth=0;"/>
+				<matrixitems value="locked=false;matrixactive=false;swimlanesactive=true;kanbanactive=false;width=1;clrLine=0;"/>
+				<extendedProperties/>
+				<elements>
+					<element geometry="Left=220;Top=1020;Right=295;Bottom=1070;" subject="EAID_91D3E6A8_2E20_486d_ACC0_1075F9C192A8" seqno="1" style="DUID=51DD79A3;"/>
+					<element geometry="Left=230;Top=760;Right=305;Bottom=810;" subject="EAID_2949B596_C835_4be5_AF4B_AB091FA68F5F" seqno="2" style="DUID=67CD7E67;"/>
+					<element geometry="Left=210;Top=530;Right=309;Bottom=596;" subject="EAID_90911C97_6D75_4dae_80B6_E4DA9065C5B6" seqno="3" style="DUID=B33C5039;"/>
+					<element geometry="Left=220;Top=340;Right=295;Bottom=390;" subject="EAID_4F32176B_B639_4a07_ABE9_E29CF4C251B4" seqno="4" style="DUID=84AD177D;"/>
+					<element geometry="Left=210;Top=80;Right=285;Bottom=130;" subject="EAID_C6D1089F_F3B4_4a5c_B2F1_3945EAA59AED" seqno="5" style="DUID=38849990;"/>
+					<element geometry="Left=500;Top=1140;Right=575;Bottom=1190;" subject="EAID_729D2F70_AEFB_4d04_958C_CC568032E175" seqno="6" style="DUID=9B826616;"/>
+					<element geometry="Left=500;Top=1060;Right=575;Bottom=1110;" subject="EAID_33E5EBD0_215B_4c9d_8FE8_BFE1E1406D2E" seqno="7" style="DUID=E33EE748;"/>
+					<element geometry="Left=370;Top=1100;Right=445;Bottom=1150;" subject="EAID_508763DD_56D9_4521_BF89_F505F85592F5" seqno="8" style="DUID=6757E32C;"/>
+					<element geometry="Left=370;Top=990;Right=445;Bottom=1040;" subject="EAID_69DEECFB_C5CA_4bc0_A36B_AF9421364ACF" seqno="9" style="DUID=A7589279;"/>
+					<element geometry="Left=380;Top=450;Right=470;Bottom=510;" subject="EAID_7C42DC3C_3B8B_4268_BF96_D3F9923A6AE3" seqno="10" style="DUID=E99E918B;"/>
+					<element geometry="Left=390;Top=380;Right=465;Bottom=430;" subject="EAID_EFEC809D_9120_43c2_90E5_601662CD8EAA" seqno="11" style="DUID=CFA351A6;"/>
+					<element geometry="Left=380;Top=300;Right=470;Bottom=360;" subject="EAID_81DEE7AC_1CC6_47e8_9E9F_AEEEE4C41527" seqno="12" style="DUID=E654745D;"/>
+					<element geometry="Left=380;Top=220;Right=455;Bottom=270;" subject="EAID_EBB82CC8_70EC_4e92_912F_F1307002132A" seqno="13" style="DUID=E098DBB2;"/>
+					<element geometry="Left=360;Top=910;Right=450;Bottom=970;" subject="EAID_B0D1498B_0788_42c4_838A_04DEF097A5AB" seqno="14" style="DUID=90625F89;"/>
+					<element geometry="Left=360;Top=830;Right=450;Bottom=890;" subject="EAID_6979095E_7FE8_4b38_8367_B81E0EEEFC0F" seqno="15" style="DUID=B1FEBC4D;"/>
+					<element geometry="Left=360;Top=750;Right=450;Bottom=810;" subject="EAID_C5941402_854A_4e32_A8AD_856FF76A84B1" seqno="16" style="DUID=F189C3AC;"/>
+					<element geometry="Left=370;Top=680;Right=445;Bottom=730;" subject="EAID_460A157E_3D1D_40da_81C2_C3534291975D" seqno="17" style="DUID=A9729D88;"/>
+					<element geometry="Left=90;Top=620;Right=140;Bottom=720;" subject="EAID_DF1C0B20_0A4A_4f3a_97BC_2EEC84D774AA" seqno="18" style="DUID=6AF9E57F;"/>
+					<element geometry="Left=370;Top=610;Right=445;Bottom=660;" subject="EAID_56239529_9A42_4c9b_9AFB_D99A4669B4C5" seqno="19" style="DUID=DE982E54;"/>
+					<element geometry="Left=390;Top=150;Right=469;Bottom=203;" subject="EAID_A97DBE9C_41F6_46f3_846F_594A0D95659E" seqno="20" style="DUID=EC36DF32;"/>
+					<element geometry="Left=390;Top=80;Right=469;Bottom=133;" subject="EAID_A7394A6C_EFC0_4ea2_B45F_FDCC28ABE594" seqno="21" style="DUID=43E5AA64;"/>
+					<element geometry="Left=390;Top=10;Right=465;Bottom=60;" subject="EAID_7DC7618B_5B75_483e_87CE_3F486BECFC50" seqno="22" style="DUID=21ADA1D7;"/>
+					<element geometry="Left=90;Top=60;Right=140;Bottom=160;" subject="EAID_2442E5D1_7BA1_4303_A6F5_031642673678" seqno="23" style="DUID=84D042DC;"/>
+					<element geometry="SX=0;SY=0;EX=0;EY=0;EDGE=1;$LLB=;LLT=;LMT=;LMB=CX=38:CY=13:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LRT=;LRB=;IRHS=;ILHS=;Path=;" subject="EAID_2CF0A1D9_7CBA_476c_95A6_37FAD57FBAA5" style="Mode=3;EOID=DE982E54;SOID=67CD7E67;Color=-1;LWidth=0;Hidden=0;"/>
+					<element geometry="SX=0;SY=0;EX=0;EY=0;EDGE=2;$LLB=;LLT=;LMT=;LMB=CX=38:CY=13:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LRT=;LRB=;IRHS=;ILHS=;Path=;" subject="EAID_AAAEDD0A_CBAF_44a3_9F40_A5B840C3C780" style="Mode=3;EOID=21ADA1D7;SOID=38849990;Color=-1;LWidth=0;Hidden=0;"/>
+					<element geometry="SX=0;SY=0;EX=0;EY=0;EDGE=2;$LLB=;LLT=;LMT=;LMB=CX=38:CY=13:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LRT=;LRB=;IRHS=;ILHS=;Path=;" subject="EAID_5F73D777_F132_46f9_A288_6F71AFE36CFA" style="Mode=3;EOID=43E5AA64;SOID=38849990;Color=-1;LWidth=0;Hidden=0;"/>
+					<element geometry="SX=0;SY=0;EX=0;EY=0;EDGE=2;$LLB=;LLT=;LMT=;LMB=CX=38:CY=13:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LRT=;LRB=;IRHS=;ILHS=;Path=;" subject="EAID_7B9525EC_0239_4875_8CFA_ACB83DB22F25" style="Mode=3;EOID=EC36DF32;SOID=38849990;Color=-1;LWidth=0;Hidden=0;"/>
+					<element geometry="SX=0;SY=0;EX=0;EY=0;EDGE=1;$LLB=;LLT=;LMT=;LMB=CX=38:CY=13:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LRT=;LRB=;IRHS=;ILHS=;Path=;" subject="EAID_E94249FF_E5E5_40c1_AD06_E94B55637A8E" style="Mode=3;EOID=E098DBB2;SOID=84AD177D;Color=-1;LWidth=0;Hidden=0;"/>
+					<element geometry="SX=0;SY=0;EX=0;EY=0;EDGE=1;$LLB=;LLT=;LMT=;LMB=;LRT=;LRB=;IRHS=;ILHS=;Path=;" subject="EAID_5D1403C8_0FFE_4a2b_99A4_5F0BE30D0A79" style="Mode=3;EOID=84AD177D;SOID=6AF9E57F;Color=-1;LWidth=0;Hidden=0;"/>
+					<element geometry="SX=0;SY=0;EX=0;EY=0;EDGE=2;$LLB=;LLT=;LMT=;LMB=CX=38:CY=13:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LRT=;LRB=;IRHS=;ILHS=;Path=;" subject="EAID_D1BC39C0_6D10_4834_93A7_281187EF1E59" style="Mode=3;EOID=E654745D;SOID=84AD177D;Color=-1;LWidth=0;Hidden=0;"/>
+					<element geometry="SX=0;SY=0;EX=0;EY=0;EDGE=2;$LLB=;LLT=;LMT=;LMB=CX=38:CY=13:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LRT=;LRB=;IRHS=;ILHS=;Path=;" subject="EAID_3D9C0DE2_9EF7_46a1_BC65_647B1F75686C" style="Mode=3;EOID=CFA351A6;SOID=84AD177D;Color=-1;LWidth=0;Hidden=0;"/>
+					<element geometry="SX=0;SY=0;EX=0;EY=0;EDGE=3;$LLB=;LLT=;LMT=;LMB=CX=38:CY=13:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LRT=;LRB=;IRHS=;ILHS=;Path=;" subject="EAID_A02225AD_4FD9_48ed_82F6_54A18EFA7E97" style="Mode=3;EOID=E99E918B;SOID=84AD177D;Color=-1;LWidth=0;Hidden=0;"/>
+					<element geometry="SX=0;SY=0;EX=0;EY=0;EDGE=2;$LLB=;LLT=;LMT=;LMB=;LRT=;LRB=;IRHS=;ILHS=;Path=;" subject="EAID_B094ACF8_A710_4ccd_B1A4_9030674AFE3B" style="Mode=3;EOID=38849990;SOID=84D042DC;Color=-1;LWidth=0;Hidden=0;"/>
+					<element geometry="SX=0;SY=0;EX=0;EY=0;EDGE=2;$LLB=;LLT=;LMT=;LMB=;LRT=;LRB=;IRHS=;ILHS=;Path=;" subject="EAID_356AFE15_C90F_4f02_A60B_8EA6FA923588" style="Mode=3;EOID=67CD7E67;SOID=6AF9E57F;Color=-1;LWidth=0;Hidden=0;"/>
+					<element geometry="SX=0;SY=0;EX=0;EY=0;EDGE=3;$LLB=;LLT=;LMT=;LMB=;LRT=;LRB=;IRHS=;ILHS=;Path=;" subject="EAID_99CF9893_EA6F_453e_846A_36B43FC01F52" style="Mode=3;EOID=6AF9E57F;SOID=84D042DC;Color=-1;LWidth=0;Hidden=0;"/>
+					<element geometry="SX=0;SY=0;EX=0;EY=0;EDGE=2;$LLB=;LLT=;LMT=;LMB=CX=38:CY=13:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LRT=;LRB=;IRHS=;ILHS=;Path=;" subject="EAID_68391BD3_1E97_43d4_B041_AFE7AFB23E45" style="Mode=3;EOID=A9729D88;SOID=67CD7E67;Color=-1;LWidth=0;Hidden=0;"/>
+					<element geometry="SX=0;SY=0;EX=0;EY=0;EDGE=2;$LLB=;LLT=;LMT=;LMB=CX=38:CY=13:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LRT=;LRB=;IRHS=;ILHS=;Path=;" subject="EAID_FEB5EE90_B251_41d1_A3A5_6FB0E36B9AEB" style="Mode=3;EOID=F189C3AC;SOID=67CD7E67;Color=-1;LWidth=0;Hidden=0;"/>
+					<element geometry="SX=0;SY=0;EX=0;EY=0;EDGE=2;$LLB=;LLT=;LMT=;LMB=CX=38:CY=13:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LRT=;LRB=;IRHS=;ILHS=;Path=;" subject="EAID_C8A156F3_B5DE_4e25_A34A_AD96AF042069" style="Mode=3;EOID=B1FEBC4D;SOID=67CD7E67;Color=-1;LWidth=0;Hidden=0;"/>
+					<element geometry="SX=0;SY=0;EX=0;EY=0;EDGE=3;$LLB=;LLT=;LMT=;LMB=CX=38:CY=13:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LRT=;LRB=;IRHS=;ILHS=;Path=;" subject="EAID_220A5436_12BA_490a_A416_9D03AB9B34D5" style="Mode=3;EOID=90625F89;SOID=67CD7E67;Color=-1;LWidth=0;Hidden=0;"/>
+					<element geometry="SX=0;SY=0;EX=0;EY=0;EDGE=3;$LLB=;LLT=;LMT=;LMB=;LRT=;LRB=;IRHS=;ILHS=;Path=;" subject="EAID_3AEBA2C3_B2CB_422c_B4EC_0CE21CA43F5A" style="Mode=3;EOID=51DD79A3;SOID=6AF9E57F;Color=-1;LWidth=0;Hidden=0;"/>
+					<element geometry="SX=0;SY=0;EX=0;EY=0;EDGE=2;$LLB=;LLT=;LMT=;LMB=CX=38:CY=13:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LRT=;LRB=;IRHS=;ILHS=;Path=;" subject="EAID_8175F5A7_9E2E_431e_AA06_C3E5C4C6415C" style="Mode=3;EOID=A7589279;SOID=51DD79A3;Color=-1;LWidth=0;Hidden=0;"/>
+					<element geometry="SX=0;SY=0;EX=0;EY=0;EDGE=2;$LLB=;LLT=;LMT=;LMB=CX=38:CY=13:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LRT=;LRB=;IRHS=;ILHS=;Path=;" subject="EAID_11D0F376_CA50_49ef_B942_A3A2BE03DBB3" style="Mode=3;EOID=6757E32C;SOID=51DD79A3;Color=-1;LWidth=0;Hidden=0;"/>
+					<element geometry="SX=0;SY=0;EX=0;EY=0;EDGE=4;$LLB=;LLT=;LMT=;LMB=CX=37:CY=13:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LRT=;LRB=;IRHS=;ILHS=;Path=;" subject="EAID_AD30B4F4_1E23_492f_B326_BB75C54D1EDB" style="Mode=3;EOID=6757E32C;SOID=E33EE748;Color=-1;LWidth=0;Hidden=0;"/>
+					<element geometry="SX=0;SY=0;EX=0;EY=0;EDGE=4;$LLB=;LLT=;LMT=;LMB=CX=37:CY=13:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LRT=;LRB=;IRHS=;ILHS=;Path=;" subject="EAID_0B5EB9C0_3990_4754_AC8E_207F2D6A49A2" style="Mode=3;EOID=6757E32C;SOID=9B826616;Color=-1;LWidth=0;Hidden=0;"/>
+					<element geometry="SX=0;SY=0;EX=0;EY=0;EDGE=2;$LLB=;LLT=;LMT=;LMB=;LRT=;LRB=;IRHS=;ILHS=;Path=;" subject="EAID_99D13B0B_D9ED_4a0f_A754_C783E95935F3" style="Mode=3;EOID=B33C5039;SOID=6AF9E57F;Color=-1;LWidth=0;Hidden=0;"/>
+				</elements>
+			</diagram>
+		</diagrams>
+	</xmi:Extension>
+</xmi:XMI>
