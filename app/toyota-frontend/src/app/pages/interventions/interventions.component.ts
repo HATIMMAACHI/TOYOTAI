@@ -2,9 +2,11 @@ import { Component, OnInit, ChangeDetectorRef } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { InterventionService } from '../../services/intervention';
+import { VehiculeService } from '../../services/vehicule';
 import { AuthService } from '../../services/auth.service';
 import { ReportService } from '../../services/report.service';
 import { Intervention } from '../../models/intervention';
+import { Vehicule } from '../../models/vehicule';
 import { MatCardModule } from '@angular/material/card';
 import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatInputModule } from '@angular/material/input';
@@ -14,6 +16,7 @@ import { MatDatepickerModule } from '@angular/material/datepicker';
 import { MatNativeDateModule } from '@angular/material/core';
 import { MatTableModule } from '@angular/material/table';
 import { MatPaginatorModule } from '@angular/material/paginator';
+import { MatIconModule } from '@angular/material/icon';
 
 @Component({
   selector: 'app-interventions',
@@ -29,10 +32,11 @@ import { MatPaginatorModule } from '@angular/material/paginator';
     MatDatepickerModule,
     MatNativeDateModule,
     MatTableModule,
-    MatPaginatorModule
+    MatPaginatorModule,
+    MatIconModule
   ],
   templateUrl: './interventions.html',
-  styleUrl: './interventions.css',
+  styleUrls: ['./interventions.css'],
 })
 export class Interventions implements OnInit {
   interventions: Intervention[] = [];
@@ -45,6 +49,9 @@ export class Interventions implements OnInit {
     statut: 'En attente',
     vehiculeId: undefined
   };
+  showAddForm: boolean = false;
+
+  vehicules: Vehicule[] = [];
 
   interventionTypes = [
     'Révision',
@@ -60,12 +67,26 @@ export class Interventions implements OnInit {
   constructor(
     private interventionService: InterventionService,
     private reportService: ReportService,
+    private vehiculeService: VehiculeService,
     private cdr: ChangeDetectorRef,
     public auth: AuthService
   ) {}
 
   ngOnInit() {
     this.loadInterventions();
+    this.loadVehicules();
+  }
+
+  loadVehicules() {
+    this.vehiculeService.getVehicules().subscribe({
+      next: (data) => {
+        this.vehicules = data;
+      },
+      error: (err) => {
+        console.error('Error loading vehicles:', err);
+        this.vehicules = [];
+      }
+    });
   }
 
   loadInterventions() {
@@ -85,6 +106,10 @@ export class Interventions implements OnInit {
         this.newIntervention.typeIntervention && 
         this.newIntervention.description &&
         this.newIntervention.vehiculeId) {
+
+      // attach nested vehicule object expected by the backend
+      (this.newIntervention as any).vehicule = { id: this.newIntervention.vehiculeId };
+
       this.interventionService.addIntervention(this.newIntervention).subscribe({
         next: () => {
           this.loadInterventions();
@@ -96,6 +121,7 @@ export class Interventions implements OnInit {
             statut: 'En attente',
             vehiculeId: undefined
           };
+          this.showAddForm = false;
         },
         error: (err) => {
           console.error('Error adding intervention:', err);
@@ -105,6 +131,10 @@ export class Interventions implements OnInit {
     } else {
       alert('Veuillez remplir tous les champs requis');
     }
+  }
+
+  toggleAddForm() {
+    this.showAddForm = !this.showAddForm;
   }
 
   editIntervention(intervention: Intervention) {

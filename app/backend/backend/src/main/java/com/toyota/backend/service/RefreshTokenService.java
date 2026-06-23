@@ -3,6 +3,7 @@ package com.toyota.backend.service;
 import com.toyota.backend.entity.RefreshToken;
 import com.toyota.backend.entity.User;
 import com.toyota.backend.repository.RefreshTokenRepository;
+import jakarta.transaction.Transactional;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
@@ -19,6 +20,7 @@ public class RefreshTokenService {
     private long refreshTokenExpiration; // In milliseconds (e.g., 7 days)
 
     // 🔄 Generate refresh token for user
+    @Transactional
     public RefreshToken createRefreshToken(User user) {
         // Invalidate old tokens for this user
         refreshTokenRepository.deleteByUser(user);

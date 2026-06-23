@@ -19,6 +19,7 @@ export class AuthService {
   private tokenExpirationTimer: any;
   private refreshTokenTimer: any;
   private userRole$ = new BehaviorSubject<string | null>(null);
+  private username$ = new BehaviorSubject<string | null>(null);
   private logoutSubject = new Subject<void>();
 
   constructor(
@@ -31,7 +32,7 @@ export class AuthService {
   login(data: any) {
     return this.http.post<LoginResponse>(this.API + '/login', data).pipe(
       tap(response => {
-        this.saveTokensInternal(response.accessToken, response.refreshToken, response.role, response.expiresIn);
+        this.saveTokensInternal(response.accessToken, response.refreshToken, response.role, response.username, response.expiresIn);
       }),
       catchError(error => {
         console.error('Login failed:', error);
@@ -60,11 +61,13 @@ export class AuthService {
   }
 
   // Save both access and refresh tokens (internal method)
-  private saveTokensInternal(accessToken: string, refreshToken: string, role: string, expiresIn: number) {
+  private saveTokensInternal(accessToken: string, refreshToken: string, role: string, username: string, expiresIn: number) {
     localStorage.setItem('accessToken', accessToken);
     localStorage.setItem('refreshToken', refreshToken);
     localStorage.setItem('role', role);
+    localStorage.setItem('username', username);
     this.userRole$.next(role);
+    this.username$.next(username);
     
     this.setupTokenExpirationTimers(expiresIn);
   }
@@ -74,6 +77,10 @@ export class AuthService {
     localStorage.setItem('accessToken', res.accessToken);
     localStorage.setItem('refreshToken', res.refreshToken);
     localStorage.setItem('role', res.role);
+    if (res.username) {
+      localStorage.setItem('username', res.username);
+      this.username$.next(res.username);
+    }
   }
 
   // Save only access token (for refresh endpoint)
@@ -94,6 +101,10 @@ export class AuthService {
 
   getRole() {
     return localStorage.getItem('role');
+  }
+
+  getUsername() {
+    return localStorage.getItem('username');
   }
 
   getRole$() {
@@ -178,8 +189,10 @@ export class AuthService {
   // Initialize tokens on service creation
   private initializeToken() {
     const role = this.getRole();
+    const username = this.getUsername();
     if (role) {
       this.userRole$.next(role);
+      if (username) this.username$.next(username);
       this.setupTokenExpirationTimers(0);
     }
   }

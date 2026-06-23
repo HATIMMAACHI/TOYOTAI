@@ -29,12 +29,18 @@ public interface InterventionRepository extends JpaRepository<Intervention, Long
     @Query("SELECT i FROM Intervention i WHERE i.dateIntervention = :date ORDER BY i.id DESC")
     List<Intervention> findByDateIntervention(@Param("date") LocalDate date);
 
+    @Query("SELECT i FROM Intervention i ORDER BY i.dateIntervention DESC LIMIT 10")
+    List<Intervention> findRecentInterventions();
+
     @Query("SELECT MONTH(i.dateIntervention), COUNT(i) FROM Intervention i GROUP BY MONTH(i.dateIntervention)")
     List<Object[]> countInterventionsByMonth();
 
     @Query("SELECT i.statut, COUNT(i) FROM Intervention i GROUP BY i.statut")
     List<Object[]> countByStatus();
 
-    @Query("SELECT SUM(i.prix) FROM Intervention i")
+    @Query("SELECT SUM(i.cout) FROM Intervention i")
     Double totalRevenue();
+
+    @Query("SELECT MONTH(i.dateIntervention), SUM(i.cout) FROM Intervention i GROUP BY MONTH(i.dateIntervention)")
+    List<Object[]> revenueByMonth();
 }

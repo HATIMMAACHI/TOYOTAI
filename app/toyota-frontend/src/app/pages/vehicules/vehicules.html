@@ -1,10 +1,26 @@
 <div class="vehicules-container">
-  <h1>🚗 Gestion des Véhicules</h1>
+  <div class="page-header">
+    <h1 style="display: flex; align-items: center; gap: 8px; margin: 0;">
+      <mat-icon>directions_car</mat-icon> Gestion des Véhicules
+    </h1>
+    <button mat-raised-button color="primary" (click)="toggleAddForm()" class="premium-btn">
+      <mat-icon>{{ showAddForm ? 'close' : 'add_circle' }}</mat-icon>
+      {{ showAddForm ? 'Annuler' : 'Ajouter Véhicule' }}
+    </button>
+  </div>
 
-  <mat-card class="add-vehicule-card">
-    <h2>➕ Ajouter un Nouveau Véhicule</h2>
+  <div class="form-wrapper" [class.show]="showAddForm">
+    <mat-card class="add-vehicule-card glass-card" *ngIf="showAddForm">
+      <h2 style="display: flex; align-items: center; gap: 8px;"><mat-icon>add_circle</mat-icon> Nouveau Véhicule</h2>
     
     <div class="form-grid">
+      <mat-form-field appearance="outline">
+        <mat-label>Client *</mat-label>
+        <mat-select [(ngModel)]="newVehicule.clientId">
+          <mat-option *ngFor="let c of clients" [value]="c.id">{{ c.nom }} {{ c.prenom }}</mat-option>
+        </mat-select>
+      </mat-form-field>
+
       <mat-form-field appearance="outline">
         <mat-label>Marque *</mat-label>
         <input matInput [(ngModel)]="newVehicule.marque" placeholder="Toyota, Mercedes...">
@@ -36,16 +52,26 @@
       </mat-form-field>
     </div>
 
-    <button mat-raised-button color="primary" (click)="addVehicule()" class="submit-btn">
-      ✅ Ajouter Véhicule
+    <button mat-raised-button color="primary" (click)="addVehicule()" class="submit-btn" style="display: flex; align-items: center; gap: 8px;">
+      <mat-icon>check_circle</mat-icon> Ajouter Véhicule
     </button>
-  </mat-card>
+    </mat-card>
+  </div>
 
-  <mat-card class="list-card">
-    <h2>📋 Liste des Véhicules</h2>
+  <mat-card class="list-card glass-card">
+    <h2 style="display: flex; align-items: center; gap: 8px;"><mat-icon>list</mat-icon> Liste des Véhicules</h2>
+
+    <div class="search-section">
+      <mat-form-field appearance="outline" class="search-field">
+        <mat-label>Rechercher un véhicule</mat-label>
+        <input matInput [(ngModel)]="searchText"
+               (keyup)="searchVehicules()"
+               placeholder="Marque, modèle, immatriculation...">
+      </mat-form-field>
+    </div>
 
     <div class="table-wrapper">
-      <table mat-table [dataSource]="vehicules" class="vehicules-table">
+      <table mat-table [dataSource]="filteredVehicules" class="vehicules-table">
         
         <ng-container matColumnDef="marque">
           <th mat-header-cell *matHeaderCellDef>Marque</th>
@@ -81,10 +107,13 @@
           <th mat-header-cell *matHeaderCellDef>Actions</th>
           <td mat-cell *matCellDef="let v">
             <button mat-icon-button color="primary" (click)="editVehicule(v)" title="Modifier">
-              ✏️
+              <mat-icon>edit</mat-icon>
+            </button>
+            <button mat-icon-button color="accent" (click)="viewHistory(v)" title="Historique">
+              <mat-icon>history</mat-icon>
             </button>
             <button mat-icon-button color="warn" (click)="deleteVehicule(v.id)" title="Supprimer">
-              🗑️
+              <mat-icon>delete</mat-icon>
             </button>
           </td>
         </ng-container>
@@ -94,14 +123,67 @@
       </table>
     </div>
 
-    <div *ngIf="vehicules.length === 0" class="no-data">
+    <div *ngIf="filteredVehicules.length === 0" class="no-data">
       <p>Aucun véhicule trouvé.</p>
     </div>
   </mat-card>
 
+  <mat-card *ngIf="selectedVehiculeHistory" class="history-card glass-card">
+    <h2 style="display: flex; align-items: center; gap: 8px;"><mat-icon>history</mat-icon> Historique des interventions pour {{ selectedVehiculeHistory.marque }} {{ selectedVehiculeHistory.modele }}</h2>
+    <p class="history-meta">Immatriculation : {{ selectedVehiculeHistory.immatriculation }}</p>
+    <div class="table-wrapper">
+      <table mat-table [dataSource]="vehicleHistory" class="vehicules-table">
+
+        <ng-container matColumnDef="dateIntervention">
+          <th mat-header-cell *matHeaderCellDef>Date</th>
+          <td mat-cell *matCellDef="let i">{{ i.dateIntervention | date:'dd/MM/yyyy' }}</td>
+        </ng-container>
+
+        <ng-container matColumnDef="typeIntervention">
+          <th mat-header-cell *matHeaderCellDef>Type</th>
+          <td mat-cell *matCellDef="let i">{{ i.typeIntervention }}</td>
+        </ng-container>
+
+        <ng-container matColumnDef="statut">
+          <th mat-header-cell *matHeaderCellDef>Statut</th>
+          <td mat-cell *matCellDef="let i">
+            <span class="status-badge" [class]="'status-' + i.statut.toLowerCase().replace(' ', '-')">
+              {{ i.statut }}
+            </span>
+          </td>
+        </ng-container>
+
+        <ng-container matColumnDef="cout">
+          <th mat-header-cell *matHeaderCellDef>Coût</th>
+          <td mat-cell *matCellDef="let i">{{ i.cout | currency:'DH' }}</td>
+        </ng-container>
+
+        <ng-container matColumnDef="actions">
+          <th mat-header-cell *matHeaderCellDef>Actions</th>
+          <td mat-cell *matCellDef="let i">
+            <button mat-icon-button color="primary" (click)="editVehicule(selectedVehiculeHistory!)" title="Éditer véhicule">
+              <mat-icon>edit</mat-icon>
+            </button>
+          </td>
+        </ng-container>
+
+        <tr mat-header-row *matHeaderRowDef="['dateIntervention', 'typeIntervention', 'statut', 'cout', 'actions']"></tr>
+        <tr mat-row *matRowDef="let row; columns: ['dateIntervention', 'typeIntervention', 'statut', 'cout', 'actions'];"></tr>
+      </table>
+    </div>
+
+    <div *ngIf="vehicleHistory.length === 0" class="no-data">
+      <p>Aucune intervention enregistrée pour ce véhicule.</p>
+    </div>
+
+    <div class="history-actions">
+      <button mat-raised-button color="primary" (click)="clearHistory()">Fermer l'historique</button>
+    </div>
+  </mat-card>
+
   <div *ngIf="selectedVehicule" class="edit-section">
-    <mat-card>
-      <h2>✏️ Modifier Véhicule</h2>
+    <mat-card class="glass-card">
+      <h2 style="display: flex; align-items: center; gap: 8px;"><mat-icon>edit</mat-icon> Modifier Véhicule</h2>
       
       <div class="form-grid">
         <mat-form-field appearance="outline">
@@ -135,12 +217,12 @@
         </mat-form-field>
       </div>
 
-      <div class="form-actions">
-        <button mat-raised-button color="primary" (click)="updateVehicule()">
-          💾 Sauvegarder
+      <div class="form-actions" style="display: flex; gap: 16px;">
+        <button mat-raised-button color="primary" (click)="updateVehicule()" style="display: flex; align-items: center; gap: 8px;">
+          <mat-icon>save</mat-icon> Sauvegarder
         </button>
-        <button mat-raised-button (click)="selectedVehicule = null">
-          ❌ Annuler
+        <button mat-raised-button (click)="selectedVehicule = null" style="display: flex; align-items: center; gap: 8px;">
+          <mat-icon>cancel</mat-icon> Annuler
         </button>
       </div>
     </mat-card>

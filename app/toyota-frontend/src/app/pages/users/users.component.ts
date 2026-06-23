@@ -17,7 +17,7 @@ interface User {
   id?: number;
   username: string;
   password?: string;
-  role: string;
+  role: any;
 }
 
 @Component({
@@ -49,6 +49,7 @@ export class UsersComponent implements OnInit {
     password: '',
     role: 'RECEPTIONNISTE'
   };
+  showAddForm: boolean = false;
 
   roles = ['ADMIN', 'RECEPTIONNISTE'];
   displayedColumns: string[] = ['id', 'username', 'role', 'actions'];
@@ -64,7 +65,7 @@ export class UsersComponent implements OnInit {
   }
 
   loadUsers(): void {
-    this.http.get<User[]>('/api/users').subscribe({
+    this.http.get<User[]>('http://localhost:8080/api/users').subscribe({
       next: (data) => {
         this.users = data;
         this.cdr.detectChanges();
@@ -79,7 +80,12 @@ export class UsersComponent implements OnInit {
       return;
     }
 
-    this.http.post<User>('/api/users', this.newUser).subscribe({
+    const payload = {
+      ...this.newUser,
+      role: { name: this.newUser.role }
+    };
+
+    this.http.post<User>('http://localhost:8080/api/users', payload).subscribe({
       next: (createdUser) => {
         this.users.push(createdUser);
         this.newUser = {
@@ -87,6 +93,7 @@ export class UsersComponent implements OnInit {
           password: '',
           role: 'RECEPTIONNISTE'
         };
+        this.showAddForm = false;
         alert('Utilisateur créé avec succès');
         this.cdr.detectChanges();
       },
@@ -95,6 +102,10 @@ export class UsersComponent implements OnInit {
         alert('Erreur lors de la création de l\'utilisateur');
       }
     });
+  }
+
+  toggleAddForm(): void {
+    this.showAddForm = !this.showAddForm;
   }
 
   editUser(user: User): void {
@@ -109,7 +120,12 @@ export class UsersComponent implements OnInit {
       return;
     }
 
-    this.http.put<User>(`/api/users/${this.selectedUser.id}`, this.selectedUser).subscribe({
+    const payload = {
+      ...this.selectedUser,
+      role: { name: this.selectedUser.role }
+    };
+
+    this.http.put<User>(`http://localhost:8080/api/users/${this.selectedUser.id}`, payload).subscribe({
       next: (updatedUser) => {
         const index = this.users.findIndex(u => u.id === updatedUser.id);
         if (index !== -1) {
@@ -130,7 +146,7 @@ export class UsersComponent implements OnInit {
     if (!id) return;
 
     if (confirm('Êtes-vous sûr de vouloir supprimer cet utilisateur?')) {
-      this.http.delete(`/api/users/${id}`).subscribe({
+      this.http.delete(`http://localhost:8080/api/users/${id}`).subscribe({
         next: () => {
           this.users = this.users.filter(u => u.id !== id);
           alert('Utilisateur supprimé avec succès');
@@ -146,14 +162,19 @@ export class UsersComponent implements OnInit {
 
   filterByRole(role: string): User[] {
     if (!role) return this.users;
-    return this.users.filter(u => u.role === role);
+    return this.users.filter(u => this.getRoleName(u) === role);
   }
 
   getTechnicianCount(): number {
-    return this.users.filter(u => u.role === 'RECEPTIONNISTE').length;
+    return this.users.filter(u => this.getRoleName(u) === 'RECEPTIONNISTE').length;
   }
 
   getAdminCount(): number {
-    return this.users.filter(u => u.role === 'ADMIN').length;
+    return this.users.filter(u => this.getRoleName(u) === 'ADMIN').length;
+  }
+
+  getRoleName(user: User): string {
+    if (!user || !user.role) return '';
+    return typeof user.role === 'object' ? user.role.name : user.role;
   }
 }

@@ -1,8 +1,17 @@
 <div class="clients-container">
-  <h1>👥 Gestion des Clients</h1>
+  <div class="page-header">
+    <h1 style="display: flex; align-items: center; gap: 8px; margin: 0;">
+      <mat-icon>people</mat-icon> Gestion des Clients
+    </h1>
+    <button mat-raised-button color="primary" (click)="toggleAddForm()" class="premium-btn">
+      <mat-icon>{{ showAddForm ? 'close' : 'person_add' }}</mat-icon>
+      {{ showAddForm ? 'Annuler' : 'Ajouter Client' }}
+    </button>
+  </div>
 
-  <mat-card class="add-client-card">
-    <h2>➕ Ajouter un Nouveau Client</h2>
+  <div class="form-wrapper" [class.show]="showAddForm">
+    <mat-card class="add-client-card glass-card" *ngIf="showAddForm">
+      <h2 style="display: flex; align-items: center; gap: 8px;"><mat-icon>person_add</mat-icon> Nouveau Client</h2>
 
     <div class="form-grid">
       <mat-form-field appearance="outline">
@@ -36,13 +45,14 @@
       </mat-form-field>
     </div>
 
-    <button mat-raised-button color="primary" (click)="addClient()" class="submit-btn">
-      ✅ Ajouter Client
+    <button mat-raised-button color="primary" (click)="addClient()" class="submit-btn" style="display: flex; align-items: center; gap: 8px;">
+      <mat-icon>check_circle</mat-icon> Ajouter Client
     </button>
-  </mat-card>
+    </mat-card>
+  </div>
 
-  <mat-card class="list-card">
-    <h2>📋 Liste des Clients</h2>
+  <mat-card class="list-card glass-card">
+    <h2 style="display: flex; align-items: center; gap: 8px;"><mat-icon>list</mat-icon> Liste des Clients</h2>
     
     <div class="search-section">
       <mat-form-field appearance="outline" class="search-field">
@@ -85,10 +95,10 @@
           <th mat-header-cell *matHeaderCellDef>Actions</th>
           <td mat-cell *matCellDef="let client">
             <button mat-icon-button color="primary" (click)="editClient(client)" title="Modifier">
-              ✏️
+              <mat-icon>edit</mat-icon>
             </button>
             <button mat-icon-button color="warn" (click)="deleteClient(client.id)" title="Supprimer">
-              🗑️
+              <mat-icon>delete</mat-icon>
             </button>
           </td>
         </ng-container>
@@ -107,8 +117,8 @@
   </mat-card>
 
   <div *ngIf="selectedClient" class="edit-section">
-    <mat-card>
-      <h2>✏️ Modifier Client</h2>
+    <mat-card class="glass-card">
+      <h2 style="display: flex; align-items: center; gap: 8px;"><mat-icon>edit</mat-icon> Modifier Client</h2>
       
       <div class="form-grid">
         <mat-form-field appearance="outline">
@@ -142,12 +152,12 @@
         </mat-form-field>
       </div>
 
-      <div class="form-actions">
-        <button mat-raised-button color="primary" (click)="updateClient()">
-          💾 Sauvegarder
+      <div class="form-actions" style="display: flex; gap: 16px;">
+        <button mat-raised-button color="primary" (click)="updateClient()" style="display: flex; align-items: center; gap: 8px;">
+          <mat-icon>save</mat-icon> Sauvegarder
         </button>
-        <button mat-raised-button (click)="selectedClient = null">
-          ❌ Annuler
+        <button mat-raised-button (click)="selectedClient = null" style="display: flex; align-items: center; gap: 8px;">
+          <mat-icon>cancel</mat-icon> Annuler
         </button>
       </div>
     </mat-card>

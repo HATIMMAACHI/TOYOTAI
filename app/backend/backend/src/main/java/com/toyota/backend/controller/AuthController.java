@@ -55,7 +55,8 @@ public class AuthController {
         }
 
         // 🔐 Generate access token (short-lived - 15 min)
-        String accessToken = jwtUtil.generateToken(user.getUsername(), dbUser.getRole().toString());
+        String roleName = dbUser.getRole().getName();
+        String accessToken = jwtUtil.generateToken(user.getUsername(), roleName);
 
         // 🔄 Generate refresh token (long-lived - 7 days)
         RefreshToken refreshToken = refreshTokenService.createRefreshToken(dbUser);
@@ -65,7 +66,7 @@ public class AuthController {
                 accessToken,
                 refreshToken.getToken(),
                 dbUser.getUsername(),
-                dbUser.getRole().toString(),
+                roleName,
                 accessTokenExpiration / 1000  // Convert to seconds
         );
     }
@@ -81,14 +82,15 @@ public class AuthController {
             User user = refreshToken.getUser();
 
             // Generate new access token
-            String newAccessToken = jwtUtil.generateToken(user.getUsername(), user.getRole().toString());
+            String roleName = user.getRole().getName();
+            String newAccessToken = jwtUtil.generateToken(user.getUsername(), roleName);
 
             // Return new access token (refresh token remains the same)
             return new LoginResponse(
                     newAccessToken,
                     request.getRefreshToken(),
                     user.getUsername(),
-                    user.getRole().toString(),
+                    roleName,
                     accessTokenExpiration / 1000
             );
         } catch (Exception e) {

@@ -75,16 +75,21 @@ public class DashboardController {
 
     @GetMapping("/stats/month")
     public List<Object[]> getByMonth() {
-        return interventionRepository.countInterventionsByMonth();
-  }
+        return interventionRepo.countInterventionsByMonth();
+    }
 
     @GetMapping("/stats/status")
     public List<Object[]> getByStatus() {
-        return interventionRepository.countByStatus();
+        return interventionRepo.countByStatus();
     }
 
     @GetMapping("/stats/revenue")
     public Double getRevenue() {
-        return interventionRepository.totalRevenue();
+        return interventionRepo.totalRevenue();
+    }
+
+    @GetMapping("/stats/revenue-by-month")
+    public List<Object[]> getRevenueByMonth() {
+        return interventionRepo.revenueByMonth();
     }
 }

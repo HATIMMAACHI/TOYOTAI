@@ -1,0 +1,26 @@
+# Toyota Backend dependencies (Maven project)
+# Le fichier pom.xml est la source de vérité pour le build Java.
+
+# Spring Boot starters
+org.springframework.boot:spring-boot-starter-data-jpa
+org.springframework.boot:spring-boot-starter-web
+org.springframework.boot:spring-boot-starter-validation
+org.springframework.boot:spring-boot-starter-security
+
+# Database connector
+com.mysql:mysql-connector-j (runtime)
+
+# Lombok
+org.projectlombok:lombok (optional)
+
+# JWT
+io.jsonwebtoken:jjwt-api:0.11.5
+io.jsonwebtoken:jjwt-impl:0.11.5 (runtime)
+io.jsonwebtoken:jjwt-jackson:0.11.5 (runtime)
+
+# Test dependencies
+org.springframework.boot:spring-boot-starter-test (test)
+
+# Build plugins
+org.springframework.boot:spring-boot-maven-plugin
+org.apache.maven.plugins:maven-compiler-plugin:3.11.0

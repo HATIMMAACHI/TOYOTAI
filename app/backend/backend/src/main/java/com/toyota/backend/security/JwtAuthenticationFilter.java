@@ -26,9 +26,12 @@ public class JwtAuthenticationFilter extends OncePerRequestFilter {
             // 🔐 Extract JWT token from Authorization header
             String token = extractTokenFromRequest(request);
 
-            if (token != null) {
+            if (token == null) {
+                logger.warn("No Authorization header present for request: " + request.getMethod() + " " + request.getRequestURI());
+            } else {
                 // Validate token and extract username
-                if (jwtUtil.validateToken(token)) {
+                boolean valid = jwtUtil.validateToken(token);
+                if (valid) {
                     String username = jwtUtil.extractUsername(token);
 
                     // Create authentication token
@@ -37,6 +40,13 @@ public class JwtAuthenticationFilter extends OncePerRequestFilter {
 
                     // Set authentication in security context
                     SecurityContextHolder.getContext().setAuthentication(authentication);
+                } else {
+                    logger.warn("Invalid JWT token for request: " + request.getMethod() + " " + request.getRequestURI());
+                    response.setStatus(HttpServletResponse.SC_UNAUTHORIZED);
+                    response.setContentType("application/json");
+                    String body = "{\"error\":\"Invalid or expired JWT token\"}";
+                    response.getWriter().write(body);
+                    return;
                 }
             }
         } catch (RuntimeException e) {

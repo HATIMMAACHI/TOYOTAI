@@ -1,11 +1,23 @@
 <div class="dashboard-container">
-  <h1>📊 Tableau de Bord</h1>
+  <h1><mat-icon>dashboard</mat-icon> Tableau de Bord</h1>
+
+  <div *ngIf="!auth.isLoggedIn()" class="not-authenticated">
+    <mat-card color="warn" class="auth-warning">
+      <p>Vous devez vous connecter pour voir les données du tableau de bord. <a routerLink="/login">Se connecter</a></p>
+    </mat-card>
+  </div>
+
+  <div *ngIf="apiError" class="api-error">
+    <mat-card color="warn" class="auth-warning">
+      <p>{{ apiError }}</p>
+    </mat-card>
+  </div>
 
   <!-- KPI Cards -->
   <div class="kpi-grid">
     <mat-card class="kpi-card">
       <div class="kpi-header">
-        <span class="kpi-icon">👥</span>
+        <mat-icon class="kpi-icon">people</mat-icon>
         <h3>Clients</h3>
       </div>
       <div class="kpi-value">{{ stats?.totalClients || 0 }}</div>
@@ -13,7 +25,7 @@
 
     <mat-card class="kpi-card">
       <div class="kpi-header">
-        <span class="kpi-icon">🚗</span>
+        <mat-icon class="kpi-icon">directions_car</mat-icon>
         <h3>Véhicules</h3>
       </div>
       <div class="kpi-value">{{ stats?.totalVehicules || 0 }}</div>
@@ -21,7 +33,7 @@
 
     <mat-card class="kpi-card">
       <div class="kpi-header">
-        <span class="kpi-icon">🔧</span>
+        <mat-icon class="kpi-icon">build</mat-icon>
         <h3>Interventions</h3>
       </div>
       <div class="kpi-value">{{ stats?.totalInterventions || 0 }}</div>
@@ -29,7 +41,7 @@
 
     <mat-card class="kpi-card">
       <div class="kpi-header">
-        <span class="kpi-icon">💰</span>
+        <mat-icon class="kpi-icon">attach_money</mat-icon>
         <h3>Revenue Total</h3>
       </div>
       <div class="kpi-value">{{ stats?.totalRevenue || 0 | currency:'DH' }}</div>
@@ -53,7 +65,7 @@
   <div class="charts-grid">
     <!-- Monthly Interventions Chart -->
     <mat-card class="chart-card">
-      <h3>📈 Interventions par Mois</h3>
+      <h3 style="display: flex; align-items: center; gap: 8px;"><mat-icon>bar_chart</mat-icon> Interventions par Mois</h3>
       <canvas baseChart
         [data]="barChartData"
         [options]="barChartOptions"
@@ -63,7 +75,7 @@
 
     <!-- Revenue Trend Chart -->
     <mat-card class="chart-card">
-      <h3>💹 Tendance du Revenue</h3>
+      <h3 style="display: flex; align-items: center; gap: 8px;"><mat-icon>trending_up</mat-icon> Tendance du Revenu</h3>
       <canvas baseChart
         [data]="lineChartData"
         [options]="lineChartOptions"
@@ -72,8 +84,8 @@
     </mat-card>
 
     <!-- Status Distribution Pie Chart -->
-    <mat-card class="chart-card full-width">
-      <h3>🥧 Distribution des Statuts</h3>
+    <mat-card class="chart-card">
+      <h3 style="display: flex; align-items: center; gap: 8px;"><mat-icon>pie_chart</mat-icon> Distribution des Statuts</h3>
       <canvas baseChart
         [data]="pieChartData"
         [options]="pieChartOptions"
@@ -84,7 +96,7 @@
 
   <!-- Recent Interventions -->
   <mat-card class="recent-card">
-    <h2>🔧 Interventions Récentes</h2>
+    <h2 style="display: flex; align-items: center; gap: 8px;"><mat-icon>build</mat-icon> Interventions Récentes</h2>
     
     <div class="table-wrapper">
       <table mat-table [dataSource]="recentInterventions" class="recent-table">

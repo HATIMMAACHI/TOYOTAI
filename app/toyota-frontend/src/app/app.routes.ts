@@ -7,10 +7,11 @@ import { LoginComponent } from './pages/login/login.component';
 import { UsersComponent } from './pages/users/users.component';
 import { AuthGuard } from './guards/auth.guard';
 import { RoleGuard } from './guards/role.guard';
+import { LoginGuard } from './guards/login.guard';
 
 export const routes: Routes = [
-  { path: '', component: Dashboard },
-  { path: 'login', component: LoginComponent },
+  { path: '', redirectTo: '/login', pathMatch: 'full' },
+  { path: 'login', component: LoginComponent, canActivate: [LoginGuard] },
   
   { 
     path: 'dashboard',
@@ -41,5 +42,6 @@ export const routes: Routes = [
     component: UsersComponent,
     canActivate: [AuthGuard, RoleGuard],
     data: { roles: ['ADMIN'] }
-  }
+  },
+  { path: '**', redirectTo: '/login' }
 ];

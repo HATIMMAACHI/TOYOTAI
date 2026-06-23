@@ -32,14 +32,18 @@ export class DashboardService {
   }
 
   getByMonth() {
-    return this.http.get<any>('http://localhost:8080/api/stats/month');
+    return this.http.get<any>(`${this.apiUrl}/stats/month`);
   }
 
   getByStatus() {
-    return this.http.get<any>('http://localhost:8080/api/stats/status');
+    return this.http.get<any>(`${this.apiUrl}/stats/status`);
   }
 
   getRevenue() {
-    return this.http.get<any>('http://localhost:8080/api/stats/revenue');
+    return this.http.get<any>(`${this.apiUrl}/stats/revenue`);
+  }
+
+  getRevenueByMonth() {
+    return this.http.get<any>(`${this.apiUrl}/stats/revenue-by-month`);
   }
 }

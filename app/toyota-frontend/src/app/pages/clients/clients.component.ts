@@ -14,8 +14,10 @@ import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatTableDataSource } from '@angular/material/table';
 import { ViewChild, AfterViewInit } from '@angular/core';
 import { MatPaginator } from '@angular/material/paginator';
+import { MatIconModule } from '@angular/material/icon';
 @Component({
   selector: 'app-clients',
+  standalone: true,
   imports: [
     CommonModule,
     FormsModule,
@@ -25,16 +27,18 @@ import { MatPaginator } from '@angular/material/paginator';
     MatTableModule,
     MatCardModule,
     MatPaginatorModule,
-    MatFormFieldModule
+    MatFormFieldModule,
+    MatIconModule
   ],
   templateUrl: './clients.html',
-  styleUrl: './clients.css',
+  styleUrls: ['./clients.css'],
 })
 export class Clients implements OnInit {
   dataSource = new MatTableDataSource<any>();
   selectedClient: Client | null = null;
   newClient: Client = { nom: '', prenom: '', cin: '', email: '', telephone: '', adresse: '' };
   searchText: string = '';
+  showAddForm: boolean = false;
   @ViewChild(MatPaginator) paginator!: MatPaginator;
 
   constructor(
@@ -64,10 +68,17 @@ export class Clients implements OnInit {
 
   addClient() {
     if (this.newClient.nom && this.newClient.prenom && this.newClient.cin) {
-      this.clientService.addClient(this.newClient).subscribe({
+      // Nettoyer les champs vides pour éviter les erreurs de validation backend
+      const payload = { ...this.newClient };
+      if (payload.email === '') payload.email = undefined as any;
+      if (payload.telephone === '') payload.telephone = undefined as any;
+      if (payload.adresse === '') payload.adresse = undefined as any;
+
+      this.clientService.addClient(payload).subscribe({
         next: () => {
           this.loadClients();
           this.newClient = { nom: '', prenom: '', cin: '', email: '', telephone: '', adresse: '' };
+          this.showAddForm = false;
         },
         error: (err) => {
           console.error('Error adding client:', err);
@@ -79,13 +90,22 @@ export class Clients implements OnInit {
     }
   }
 
+  toggleAddForm() {
+    this.showAddForm = !this.showAddForm;
+  }
+
   editClient(client: Client) {
     this.selectedClient = { ...client };
   }
 
   updateClient() {
     if (this.selectedClient && this.selectedClient.id) {
-      this.clientService.updateClient(this.selectedClient.id, this.selectedClient).subscribe({
+      const payload = { ...this.selectedClient };
+      if (payload.email === '') payload.email = undefined as any;
+      if (payload.telephone === '') payload.telephone = undefined as any;
+      if (payload.adresse === '') payload.adresse = undefined as any;
+
+      this.clientService.updateClient(this.selectedClient.id, payload).subscribe({
         next: () => {
           this.loadClients();
           this.selectedClient = null;

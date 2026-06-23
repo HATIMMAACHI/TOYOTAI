@@ -1,0 +1,243 @@
+:host {
+  display: block;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.login-wrapper {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  background: hsl(var(--bg));
+}
+
+.login-hero {
+  flex: 1.2;
+  position: relative;
+  background-color: #111;
+  /* Toyota signature deep metallic background with a subtle gradient */
+  background-image: radial-gradient(circle at top left, #eb0a1e33, transparent 50%),
+                    linear-gradient(135deg, #222 0%, #000 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem;
+  overflow: hidden;
+  color: white;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCI+PGRlZnM+PHBhdHRlcm4gaWQ9InBhdHRlcm4iIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHBhdGggZD0iTTIgMEw0IDBMIDAgNEwwIDJaTTAgMzhMMiA0MEwwIDQwaEx6TTAgMzhMMiA0MEw0IDQwaEx6TTE4IDIwTDIwIDE4TDIyIDIwTDIwIDIyeiIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjAyKSIvPjwvcGF0dGVybj48L2RlZnM+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0idXJsKCNwYXR0ZXJuKSIvPjwvc3ZnPg==');
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 600px;
+  animation: slideInLeft 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.toyota-logo-text {
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: -0.05em;
+  color: #eb0a1e;
+  margin-bottom: 2rem;
+  font-family: 'Arial Black', Impact, sans-serif;
+  text-transform: uppercase;
+}
+
+.toyota-logo-text-mobile {
+  font-size: 2.5rem;
+  font-weight: 900;
+  letter-spacing: -0.05em;
+  color: #eb0a1e;
+  font-family: 'Arial Black', Impact, sans-serif;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+  display: none;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+  color: #fff;
+}
+
+.hero-description {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 3rem;
+}
+
+.hero-features {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #fff;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  border-left: 4px solid #eb0a1e;
+  backdrop-filter: blur(10px);
+}
+
+.feature-item mat-icon {
+  color: #eb0a1e;
+}
+
+.login-panel {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: hsl(var(--surface));
+  position: relative;
+}
+
+.login-panel-content {
+  width: 100%;
+  max-width: 440px;
+  animation: fadeIn 0.6s ease;
+}
+
+.login-panel-content h2 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  color: hsl(var(--text));
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: hsl(var(--muted));
+  margin-bottom: 2.5rem;
+  line-height: 1.5;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.full {
+  width: 100%;
+}
+
+.mat-form-field {
+  border-radius: 12px;
+}
+
+mat-icon[matPrefix] {
+  margin-right: 10px;
+  color: hsl(var(--muted));
+}
+
+button.submit-btn {
+  padding: 24px 0;
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  background: #eb0a1e;
+  color: white;
+  border-radius: 8px;
+  margin-top: 1rem;
+  box-shadow: 0 10px 25px rgba(235, 10, 30, 0.25);
+  transition: all 0.3s ease;
+}
+
+button.submit-btn:hover {
+  background: #c9081a;
+  box-shadow: 0 15px 35px rgba(235, 10, 30, 0.35);
+  transform: translateY(-2px);
+}
+
+.error-message {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background: rgba(235, 10, 30, 0.1);
+  color: #eb0a1e;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  border: 1px solid rgba(235, 10, 30, 0.2);
+}
+
+.hint {
+  margin-top: 3rem;
+  padding: 1.5rem;
+  background: hsla(var(--surface-soft), 0.5);
+  border-radius: 12px;
+  border: 1px solid hsla(var(--border), 0.5);
+}
+
+.hint-title {
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+  color: hsl(var(--text));
+}
+
+.hint-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  color: hsl(var(--muted));
+}
+
+.hint-row strong {
+  color: hsl(var(--text));
+}
+
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-40px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .hero-title { font-size: 2.8rem; }
+  .login-hero { padding: 2rem; }
+}
+
+@media (max-width: 768px) {
+  .login-wrapper {
+    flex-direction: column;
+  }
+  .login-hero {
+    display: none; /* Hide hero on small screens */
+  }
+  .toyota-logo-text-mobile {
+    display: block;
+    text-align: center;
+  }
+  .login-panel {
+    padding: 1rem;
+    align-items: flex-start;
+    padding-top: 4rem;
+  }
+}
